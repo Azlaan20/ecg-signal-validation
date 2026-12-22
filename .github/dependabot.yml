@@ -3,6 +3,8 @@ updates:
   - package-ecosystem: pip
     directory: /
     schedule: { interval: monthly }
+    # The package versions belong to the frozen evaluation. This stops routine updates, security updates still come.
+    open-pull-requests-limit: 0
     cooldown: { default-days: 7 }
     groups: { python: { patterns: ["*"] } }
   - package-ecosystem: github-actions
