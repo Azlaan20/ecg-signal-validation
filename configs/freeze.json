@@ -1,0 +1,19 @@
+{
+ "configs/benchmark.json": "299f0c440557fa1822de6e5898d6ed73a1d1937a314b9969061c2e19df6e1e84",
+ "configs/data_manifest.json": "56001d0f4991b22fc45f2d03a6e0e1cf94df6726905cf9cc0d14a19936fd856d",
+ "configs/detector.json": "ae2bb6697c6eafc3b404faeb49d9071eb94d7ff2bbcafa898822467c7d674399",
+ "docs/PROTOCOL.md": "288ca089ac8c55b78763c94fea881b76f3ebdb241f3057c5f4b9d3e84eac68f7",
+ "requirements-lock.txt": "936cb34b427895081b92eeefd4dd7d7d1f3995e5d00239ca5f5790d3b2d23aa7",
+ "scripts/evaluate.py": "3c155c2d9c8fa09f55fbf48730046e5cdb704979b0afbcde720026c0011f57a2",
+ "scripts/run_benchmark.py": "c9a6b5e0f49ceb1f04490f9ec6b3ed8c3c61528cb151fd478e6675ffea95856e",
+ "src/ecgval/__init__.py": "db06aaa1b61cf6f4252edcc86008f4d45197897f6aa170775e4d3da054708995",
+ "src/ecgval/checks.py": "c91cb6bad22c6bdf2b7006c43ce4e417a7c0a56ccd66706ca2fb5850a6edfe9c",
+ "src/ecgval/config.py": "59e0127a2439cf80ffc95a04a09b52ab75cc01fd15257120b045730d826e722a",
+ "src/ecgval/detect.py": "261d6ae457c8cf64cb133cb06cf84f92b97c9f35bea9c3bdd6dc7f7f4696172c",
+ "src/ecgval/evaluate.py": "3bce15e3cf744f336147c35756cbbc52ab24f61da32f09b92c631b32d2bfa969",
+ "src/ecgval/filters.py": "23345c69d533b8cb338f889e154e0237abfa5b68454ca775c24d6af87ebb0e4b",
+ "src/ecgval/quality.py": "e5087313b63a37ac08338ebbd7b02121b95dcdca4f50d6f90daa007f95c5e6dc",
+ "src/ecgval/records.py": "b8e742df38b95a4acb323d7fe720ceaa228bb9ab26b1221bb571575dd1b4abbb",
+ "src/ecgval/stream.py": "48007ed7c5fc7959baf42b59066fc228a10fe9157188fa98e579beca8dba5780",
+ "src/ecgval/synthetic.py": "73c950def7acd9d9729a2fba109c18d9a71f23451d166cb724f65a3b276add43"
+}

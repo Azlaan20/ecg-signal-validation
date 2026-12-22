@@ -1,0 +1,143 @@
+{
+ "splits": {
+  "development": [
+   "101",
+   "105",
+   "106",
+   "108",
+   "109",
+   "112",
+   "114",
+   "115",
+   "116",
+   "118",
+   "119",
+   "122",
+   "124",
+   "201",
+   "202",
+   "203",
+   "205",
+   "207",
+   "208",
+   "209",
+   "215",
+   "220",
+   "223",
+   "230"
+  ],
+  "heldout": [
+   "100",
+   "102",
+   "103",
+   "104",
+   "107",
+   "111",
+   "113",
+   "117",
+   "121",
+   "123",
+   "200",
+   "210",
+   "212",
+   "213",
+   "214",
+   "217",
+   "219",
+   "221",
+   "222",
+   "228",
+   "231",
+   "232",
+   "233",
+   "234"
+  ]
+ },
+ "lead": 0,
+ "block": 36,
+ "tolerance_s": 0.15,
+ "skip_s": 5.0,
+ "relearn_s": 2.5,
+ "limits": {
+  "clean_sensitivity": 0.99,
+  "clean_ppv": 0.99,
+  "clean_f1_interval_low": 0.985,
+  "timing_ms": 10,
+  "heart_rate_bpm": 1.0,
+  "delay_p99_ms": 350,
+  "noise_f1": {
+   "muscle_12db": 0.97,
+   "muscle_6db": 0.9,
+   "electrode_12db": 0.98,
+   "electrode_6db": 0.94,
+   "wander_0db": 0.98
+  },
+  "mains_f1": 0.985,
+  "dropouts_f1": 0.98,
+  "real_time_factor": 10,
+  "clean_good_share": 0.95,
+  "strong_noise_good_share": 0.7
+ },
+ "cases": {
+  "muscle_12db": {
+   "noise": "ma",
+   "snr_db": 12,
+   "length_s": 600
+  },
+  "muscle_6db": {
+   "noise": "ma",
+   "snr_db": 6,
+   "length_s": 600
+  },
+  "muscle_0db": {
+   "noise": "ma",
+   "snr_db": 0,
+   "length_s": 600
+  },
+  "electrode_12db": {
+   "noise": "em",
+   "snr_db": 12,
+   "length_s": 600
+  },
+  "electrode_6db": {
+   "noise": "em",
+   "snr_db": 6,
+   "length_s": 600
+  },
+  "electrode_0db": {
+   "noise": "em",
+   "snr_db": 0,
+   "length_s": 600
+  },
+  "wander_12db": {
+   "noise": "bw",
+   "snr_db": 12,
+   "length_s": 600
+  },
+  "wander_6db": {
+   "noise": "bw",
+   "snr_db": 6,
+   "length_s": 600
+  },
+  "wander_0db": {
+   "noise": "bw",
+   "snr_db": 0,
+   "length_s": 600
+  },
+  "mains": {
+   "mains_mv": 0.5,
+   "mains_hz": 60.3,
+   "length_s": 600
+  },
+  "dropouts": {
+   "dropouts_s": [
+    0.02,
+    0.1,
+    0.5,
+    2.0,
+    10.0
+   ],
+   "length_s": 600
+  }
+ }
+}

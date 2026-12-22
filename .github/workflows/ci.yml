@@ -1,0 +1,68 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv venv --python 3.12
+      - run: uv pip sync requirements-lock.txt
+      - run: uv pip install --no-deps -e .
+      - run: uv run --no-sync ruff format --check .
+      - run: uv run --no-sync ruff check .
+      - run: uv run --no-sync mypy src
+      - run: uv run --no-sync python scripts/freeze.py
+      - run: uv run --no-sync python scripts/tables.py --check
+
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv venv --python ${{ matrix.python-version }}
+      - run: uv pip sync requirements-lock.txt
+      - run: uv pip install --no-deps -e .
+      - run: uv run --no-sync pytest -q --cov=ecgval --cov-branch --cov-report=term-missing --cov-fail-under=90
+
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv venv --python 3.12
+      - run: uv pip sync requirements-lock.txt
+      - run: uv pip install --no-deps -e .
+      # the recorded extract, twice: same result as stored, and both runs identical
+      - run: uv run --no-sync python scripts/replay.py --out out/replay.json
+      - run: uv run --no-sync python scripts/replay.py --block 7 --out out/replay7.json
+      - run: cmp out/replay.json out/replay7.json
+      - run: uv run --no-sync python scripts/check_results.py out/replay.json results/replay_extract.json --rel 0.001 --abs 0.001
+
+  dependencies:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      # Pillow ImageMath division crash: no fixed release yet, ImageMath is not used here (see SECURITY.md)
+      - run: uvx pip-audit --disable-pip --require-hashes -r requirements-lock.txt --ignore-vuln CVE-2026-137940
