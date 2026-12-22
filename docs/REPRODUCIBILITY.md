@@ -20,7 +20,7 @@ python scripts/check_results.py out/heldout.json results/heldout.json --skip run
 python scripts/evaluate.py out/heldout.json
 ```
 
-About 30 minutes with 4 processes on a laptop. Each process needs about 150 MB of memory. If a process is killed, use fewer (`--workers 2`).
+About 10 to 30 minutes with 3 processes on a laptop. Each process needs about 150 MB of memory. If a process is killed, use fewer (`--workers 2`).
 
 - There is no randomness in filter and detector. The places of the gaps and the bootstrap use fixed seeds.
 - Repeating a run confirms the stored result. It is not a new held-out test.
