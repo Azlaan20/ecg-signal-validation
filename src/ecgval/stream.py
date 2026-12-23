@@ -9,7 +9,7 @@ from dataclasses import dataclass, field
 import numpy as np
 
 from .config import Config
-from .detect import BaselineDetector, Beat, QRSDetector, _FeatureDetector
+from .detect import BaselineDetector, Beat, QRSDetector, RobustDetector, _FeatureDetector
 from .filters import CausalSOS, display_sos
 from .quality import Quality, assess
 
@@ -56,12 +56,19 @@ class Update:
     heart_rate: float | None = None  # [beats/min], None if unknown
 
 
+DETECTORS: dict[str, type[_FeatureDetector]] = {
+    "improved": QRSDetector,
+    "baseline": BaselineDetector,
+    "robust": RobustDetector,
+}
+
+
 class StreamProcessor:
     """Causal processing of one lead. The beats do not depend on how the input is cut into blocks."""
 
     def __init__(self, cfg: Config, detector: str = "improved"):
         self.cfg = cfg
-        self.detector: _FeatureDetector = {"improved": QRSDetector, "baseline": BaselineDetector}[detector](cfg)
+        self.detector: _FeatureDetector = DETECTORS[detector](cfg)
         self.display = CausalSOS(display_sos(cfg))
         self.n = 0  # samples received
         self.interruptions = 0

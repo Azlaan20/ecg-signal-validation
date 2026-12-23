@@ -200,7 +200,7 @@ def test_one_large_artefact_does_not_blind_the_detector(ecg):
     assert f1(after, found(y)[found(y) > 9000 + 3 * FS], after=0) > 0.98
 
 
-@pytest.mark.parametrize("detector", ["improved", "baseline"])
+@pytest.mark.parametrize("detector", ["improved", "baseline", "robust"])
 def test_decisions_do_not_depend_on_the_block_size(ecg, detector):
     x = ecg[0][: 20 * FS].copy()
     x += 0.15 * np.random.default_rng(3).standard_normal(len(x))
@@ -339,3 +339,53 @@ def test_heart_rate_error_in_beats_per_minute():
 def test_bootstrap_contains_the_pooled_value():
     lo, hi = bootstrap([(100, 1, 0), (90, 10, 5), (95, 3, 1)], "sensitivity")
     assert lo < 285 / 299 < hi
+
+
+# --- strong noise
+
+
+def noisy_ecg(ecg, level: float, seed: int = 5) -> np.ndarray:
+    """Noise in the band of the QRS complex, which no filter can remove."""
+    x = ecg[0].copy()
+    white = np.random.default_rng(seed).standard_normal(len(x) + 400)
+    band = np.convolve(white, qrs_fir(CFG), "same")[200 : 200 + len(x)]
+    return x + level * band / band.std()
+
+
+def test_robust_detector_equals_the_improved_one_on_a_clean_signal(ecg):
+    a, b = (process(CFG, ecg[0], detector=d).beats for d in ("improved", "robust"))
+    assert [x.r for x in a] == [x.r for x in b]
+    assert not any(x.noisy for x in b)
+
+
+def test_robust_detector_invents_fewer_beats_in_strong_noise(ecg):
+    x, truth = noisy_ecg(ecg, 0.25), ecg[1]
+    beats = {d: process(CFG, x, detector=d).beats for d in ("improved", "robust")}
+    false = {d: len(match(truth, np.array([b.r for b in v]), 54).false) for d, v in beats.items()}
+    assert false["robust"] < false["improved"]
+    assert any(b.noisy for b in beats["robust"])
+
+
+def test_robust_detector_recovers_after_noise(ecg):
+    x, truth = ecg[0].copy(), ecg[1]
+    n = 10 * FS
+    x[n : 2 * n] = noisy_ecg(ecg, 0.6)[n : 2 * n]
+    beats = np.array([b.r for b in process(CFG, x, detector="robust").beats])
+    late = truth[truth > 2 * n + 2 * FS]
+    m = match(late, beats[beats > 2 * n + 2 * FS], 54)
+    assert not m.missed and not m.false
+
+
+def test_slope_ratio_flags_noise_that_the_first_measure_misses(ecg):
+    new = Config(fs=FS, max_slope_ratio=0.12)
+    share = {}
+    for name, x in {"clean": ecg[0], "noisy": noisy_ecg(ecg, 0.2)}.items():
+        share[name] = [np.mean([q.label == "noisy" for q in process(c, x).quality[1:]]) for c in (CFG, new)]
+    assert share["clean"] == [0, 0]
+    assert share["noisy"][1] >= share["noisy"][0] and share["noisy"][1] > 0.8
+
+
+@pytest.mark.parametrize("detector", ["improved", "baseline", "robust"])
+def test_beats_come_in_order_and_never_twice(ecg, detector):
+    r = [b.r for b in process(CFG, noisy_ecg(ecg, 0.4), detector=detector).beats]
+    assert all(b - a > 0.1 * FS for a, b in zip(r, r[1:]))
