@@ -13,6 +13,12 @@
    "doi": "10.13026/C2HS3T",
    "bytes": 70945297,
    "sha256": "14a38a740c0a5f80eeec7e4352d7e0569cb3ca9692f7d0360b19342e1fa25332"
+  },
+  "svdb-1.0.0.zip": {
+   "url": "https://physionet.org/content/svdb/get-zip/1.0.0/",
+   "doi": "10.13026/C2V30W",
+   "bytes": 54576759,
+   "sha256": "ef0cf2aae45234107f5239f31662b64afba2067d707bf52f3a3adbf2de9fd25b"
   }
  }
 }

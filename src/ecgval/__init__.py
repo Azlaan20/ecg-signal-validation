@@ -4,8 +4,8 @@ For engineering evaluation and education. Not a medical device, not for diagnosi
 """
 
 from .config import Config
-from .detect import BaselineDetector, Beat, QRSDetector
+from .detect import BaselineDetector, Beat, QRSDetector, RobustDetector
 from .stream import Replay, StreamProcessor
 
-__all__ = ["BaselineDetector", "Beat", "Config", "QRSDetector", "Replay", "StreamProcessor"]
-__version__ = "1.0.0"
+__all__ = ["BaselineDetector", "Beat", "Config", "QRSDetector", "Replay", "RobustDetector", "StreamProcessor"]
+__version__ = "1.1.0"

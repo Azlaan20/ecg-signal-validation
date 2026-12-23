@@ -1,4 +1,4 @@
-"""Two causal QRS detectors. Both work on the same feature, so a comparison shows the decision logic only.
+"""Three causal QRS detectors. All work on the same feature, so a comparison shows the decision logic only.
 
 Feature: linear-phase band pass (8 to 20 Hz) -> difference -> root of the mean square over 0.1 s. A QRS complex is
 steep, so it gives one clear hump. A hump counts as a candidate once nothing larger follows within ``lookahead_s``.
@@ -7,6 +7,7 @@ steep, so it gives one clear hump. A hump counts as a candidate once nothing lar
   period. Nothing else.
 - ``QRSDetector``: signal and noise level that adapt with every candidate, a check against T waves and a search back for
   missed beats, after the ideas of Pan and Tompkins (1985). Written for this project, not a port of their program.
+- ``RobustDetector``: the same, but in strong noise the stricter of both rules counts and nothing is searched back.
 
 All filter delays are constant and known. ``Beat.r`` is corrected for them. ``Beat.decided`` is the newest sample that
 was needed, so ``decided - r`` is the true delay of a live system, without computing time.
@@ -14,7 +15,7 @@ was needed, so ``decided - r`` is the true delay of a live system, without compu
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 import numpy as np
 from scipy.ndimage import maximum_filter1d
@@ -29,6 +30,7 @@ class Beat:
     decided: int  # sample index at which the decision was made
     strength: float  # feature value [mV/s]
     how: str = "threshold"  # or "search back"
+    noisy: bool = False  # RobustDetector: decided in strong noise, so less certain
 
 
 @dataclass(frozen=True)
@@ -203,3 +205,45 @@ class QRSDetector(_FeatureDetector):
             else:  # nothing there: become more sensitive step by step
                 self.signal = max(self.noise, 0.0) + 0.7 * max(self.signal - self.noise, 0.0)
                 self.deadline += self._mean_rr()
+
+
+class RobustDetector(QRSDetector):
+    """Between two beats a clean signal is at rest, so the median of the feature is small against its maximum.
+    In noise it is not. The adaptive limit then sinks into the noise, and the search back turns noise into beats.
+    So in noise
+
+    - a beat must also reach half of the recent maximum, like in ``BaselineDetector``. The T-wave check is left out
+    - the search back waits until the noise has passed
+    """
+
+    def _recent(self, k: int) -> np.ndarray:
+        """The feature up to the moment at which a candidate at ``k`` can be judged. Nothing newer."""
+        a = max(k - self.cfg.samples(self.cfg.noise_memory_s), self.first)
+        return self.feature[a - self.first : max(k + self.look + 1 - self.first, 0)]
+
+    def noisy(self, k: int) -> bool:
+        part = self._recent(k)
+        return len(part) > 0 and float(np.median(part)) > self.cfg.noise_level * float(part.max())
+
+    def _judge(self, c: Candidate, now: int, out: list[Beat]) -> None:
+        if not self.noisy(c.k):
+            super()._judge(c, now, out)
+            return
+        self._search_back(now - 1, out)
+        if self.last is not None and c.k - self.last.k <= self.cfg.samples(self.cfg.refractory_s):
+            return
+        recent = float(self._recent(c.k).max())
+        if c.value > max(self.cfg.noise_share * recent, self.limit):
+            self._accept(c, now, "threshold", 0.125, out)
+            out[-1] = replace(out[-1], noisy=True)
+        else:
+            self.noise += 0.125 * (min(c.value, self.signal) - self.noise)
+            self.refused.append(c)
+
+    def _search_back(self, now: int, out: list[Beat]) -> None:
+        while self.deadline is not None and now >= self.deadline:
+            at = int(np.ceil(self.deadline))
+            if self.noisy(at - self.look):
+                self.deadline += 0.5 * self._mean_rr()
+            else:
+                super()._search_back(at, out)

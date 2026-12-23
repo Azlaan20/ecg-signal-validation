@@ -1,0 +1,19 @@
+{
+ "configs/data_manifest.json": "3609e6e08eab1765922a87493cd8225b11925b389aac95f17296b7be9ffd0cec",
+ "configs/detector_v2.json": "5b76106c0e55586033f0c84bd754144bcdf18238cf6863c5de05a06144594957",
+ "configs/noise_benchmark.json": "4c3691511adcd31a2b5261a879fa753b44470c054ce11f29f0b7e18424da7a51",
+ "docs/PROTOCOL_V2.md": "ed6a24572babbdbaa624edbed1480eec363f670701ecaa564fefb6324cece268",
+ "requirements-lock.txt": "936cb34b427895081b92eeefd4dd7d7d1f3995e5d00239ca5f5790d3b2d23aa7",
+ "scripts/evaluate_noise.py": "8925fc528cf3fa4514898420269522b485336d4f04649846be19a092c1ab9de2",
+ "scripts/run_noise_benchmark.py": "8c525cda3eb41f85e1fd23b97a06e911456242bce8c86261bb58dfa03d78d250",
+ "src/ecgval/__init__.py": "901642ba2c9504a2a71c747734fb62d4586816dacca00807a227b85e072c9deb",
+ "src/ecgval/checks.py": "c91cb6bad22c6bdf2b7006c43ce4e417a7c0a56ccd66706ca2fb5850a6edfe9c",
+ "src/ecgval/config.py": "8a2961939786fb26ae3545936d0a00479fde00b5db0e700ca48719e5facd95ba",
+ "src/ecgval/detect.py": "31f87bfc0de2078dd776e509b7705aff83022498d486cb17f5959e8b213dbe0a",
+ "src/ecgval/evaluate.py": "3bce15e3cf744f336147c35756cbbc52ab24f61da32f09b92c631b32d2bfa969",
+ "src/ecgval/filters.py": "23345c69d533b8cb338f889e154e0237abfa5b68454ca775c24d6af87ebb0e4b",
+ "src/ecgval/quality.py": "49dc655a118b59d58d84daecd684596f09465ade7bf2d54394678c9d587a103b",
+ "src/ecgval/records.py": "b8e742df38b95a4acb323d7fe720ceaa228bb9ab26b1221bb571575dd1b4abbb",
+ "src/ecgval/stream.py": "886f00585a0ae4fc26555ab92d31c3b4472efcaa8f4bbd40520176b285b0b228",
+ "src/ecgval/synthetic.py": "73c950def7acd9d9729a2fba109c18d9a71f23451d166cb724f65a3b276add43"
+}

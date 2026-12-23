@@ -30,6 +30,12 @@ class Config:
     search_back_share: float = 0.5
     learning_s: float = 2.0
     r_window_s: float = 0.08  # the R peak is searched this far around the QRS energy peak
+    # strong noise, used by RobustDetector: the slope never comes to rest between the beats
+    noise_level: float = 0.13  # median over maximum of the feature in the last ``noise_memory_s``, noisy above
+    noise_memory_s: float = 3.0
+    noise_share: float = (
+        0.5  # in noise a beat must reach this share of the recent maximum, and nothing is searched back
+    )
     # missing data
     max_bridge_s: float = 0.03  # shorter gaps are filled by a straight line, longer ones interrupt the detector
     rr_history: int = 8
@@ -39,6 +45,7 @@ class Config:
     flat_mv: float = 0.02
     rail_mv: float = 5.0
     max_noise_ratio: float = 0.12
+    max_slope_ratio: float | None = None  # median over maximum of the feature in the window. None: not used
     buffer_s: float = 10.0
 
     def __post_init__(self) -> None:
