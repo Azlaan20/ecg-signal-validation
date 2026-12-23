@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Study of six other noise rules on the development recordings. None is better, so the detector and the missed limit N2 stay as they are
+- The complete second test was repeated from a fresh copy on 23 December 2026: same values
+
 ## 1.1.0 (December 2026)
 
 - New `RobustDetector` for strong noise and a stricter quality rating. The improved detector is unchanged and stays the default

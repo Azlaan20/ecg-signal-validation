@@ -1,0 +1,7993 @@
+{
+ "f1": {
+  "muscle_6db": {
+   "robust": 0.9559,
+   "improved": 0.9346,
+   "baseline": 0.9556,
+   "quantile 0.2, share 0.03": 0.9558,
+   "quantile 0.2, share 0.045": 0.9544,
+   "quantile 0.2, share 0.06": 0.953,
+   "quantile 0.3, share 0.05": 0.9553,
+   "quantile 0.3, share 0.07": 0.9543,
+   "quantile 0.3, share 0.09": 0.9529
+  },
+  "muscle_3db": {
+   "robust": 0.9145,
+   "improved": 0.8811,
+   "baseline": 0.9121,
+   "quantile 0.2, share 0.03": 0.9144,
+   "quantile 0.2, share 0.045": 0.9131,
+   "quantile 0.2, share 0.06": 0.9107,
+   "quantile 0.3, share 0.05": 0.9142,
+   "quantile 0.3, share 0.07": 0.9135,
+   "quantile 0.3, share 0.09": 0.9118
+  },
+  "muscle_0db": {
+   "robust": 0.8606,
+   "improved": 0.8346,
+   "baseline": 0.8551,
+   "quantile 0.2, share 0.03": 0.8608,
+   "quantile 0.2, share 0.045": 0.8606,
+   "quantile 0.2, share 0.06": 0.8605,
+   "quantile 0.3, share 0.05": 0.8609,
+   "quantile 0.3, share 0.07": 0.8607,
+   "quantile 0.3, share 0.09": 0.8612
+  },
+  "electrode_6db": {
+   "robust": 0.9769,
+   "improved": 0.9736,
+   "baseline": 0.9714,
+   "quantile 0.2, share 0.03": 0.9769,
+   "quantile 0.2, share 0.045": 0.9768,
+   "quantile 0.2, share 0.06": 0.9765,
+   "quantile 0.3, share 0.05": 0.9769,
+   "quantile 0.3, share 0.07": 0.9771,
+   "quantile 0.3, share 0.09": 0.9769
+  },
+  "electrode_3db": {
+   "robust": 0.9504,
+   "improved": 0.9299,
+   "baseline": 0.9474,
+   "quantile 0.2, share 0.03": 0.9504,
+   "quantile 0.2, share 0.045": 0.9502,
+   "quantile 0.2, share 0.06": 0.9482,
+   "quantile 0.3, share 0.05": 0.9504,
+   "quantile 0.3, share 0.07": 0.9501,
+   "quantile 0.3, share 0.09": 0.9473
+  },
+  "electrode_0db": {
+   "robust": 0.9024,
+   "improved": 0.8728,
+   "baseline": 0.8994,
+   "quantile 0.2, share 0.03": 0.9024,
+   "quantile 0.2, share 0.045": 0.9023,
+   "quantile 0.2, share 0.06": 0.9008,
+   "quantile 0.3, share 0.05": 0.9024,
+   "quantile 0.3, share 0.07": 0.902,
+   "quantile 0.3, share 0.09": 0.8995
+  },
+  "clean": {
+   "robust": 0.9975,
+   "improved": 0.9975,
+   "baseline": 0.9815,
+   "quantile 0.2, share 0.03": 0.9975,
+   "quantile 0.2, share 0.045": 0.9975,
+   "quantile 0.2, share 0.06": 0.9975,
+   "quantile 0.3, share 0.05": 0.9975,
+   "quantile 0.3, share 0.07": 0.9975,
+   "quantile 0.3, share 0.09": 0.9975
+  }
+ },
+ "recordings": {
+  "muscle_6db": {
+   "101": {
+    "robust": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 59
+    },
+    "improved": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 107
+    },
+    "baseline": {
+     "tp": 637,
+     "fn": 3,
+     "fp": 44
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 60
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 65
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 72
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 61
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 65
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 75
+    }
+   },
+   "105": {
+    "robust": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 35
+    },
+    "improved": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 53
+    },
+    "baseline": {
+     "tp": 822,
+     "fn": 4,
+     "fp": 29
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 35
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 824,
+     "fn": 2,
+     "fp": 36
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 39
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 36
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 36
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 39
+    }
+   },
+   "106": {
+    "robust": {
+     "tp": 630,
+     "fn": 12,
+     "fp": 67
+    },
+    "improved": {
+     "tp": 637,
+     "fn": 5,
+     "fp": 139
+    },
+    "baseline": {
+     "tp": 614,
+     "fn": 28,
+     "fp": 53
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 631,
+     "fn": 11,
+     "fp": 67
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 632,
+     "fn": 10,
+     "fp": 69
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 632,
+     "fn": 10,
+     "fp": 78
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 630,
+     "fn": 12,
+     "fp": 68
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 631,
+     "fn": 11,
+     "fp": 69
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 632,
+     "fn": 10,
+     "fp": 76
+    }
+   },
+   "108": {
+    "robust": {
+     "tp": 527,
+     "fn": 30,
+     "fp": 108
+    },
+    "improved": {
+     "tp": 540,
+     "fn": 17,
+     "fp": 224
+    },
+    "baseline": {
+     "tp": 533,
+     "fn": 24,
+     "fp": 114
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 527,
+     "fn": 30,
+     "fp": 110
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 528,
+     "fn": 29,
+     "fp": 115
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 537,
+     "fn": 20,
+     "fp": 122
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 527,
+     "fn": 30,
+     "fp": 110
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 527,
+     "fn": 30,
+     "fp": 115
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 528,
+     "fn": 29,
+     "fp": 118
+    }
+   },
+   "109": {
+    "robust": {
+     "tp": 834,
+     "fn": 15,
+     "fp": 56
+    },
+    "improved": {
+     "tp": 842,
+     "fn": 7,
+     "fp": 99
+    },
+    "baseline": {
+     "tp": 840,
+     "fn": 9,
+     "fp": 59
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 834,
+     "fn": 15,
+     "fp": 56
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 834,
+     "fn": 15,
+     "fp": 56
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 835,
+     "fn": 14,
+     "fp": 61
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 834,
+     "fn": 15,
+     "fp": 56
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 834,
+     "fn": 15,
+     "fp": 57
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 836,
+     "fn": 13,
+     "fp": 62
+    }
+   },
+   "112": {
+    "robust": {
+     "tp": 846,
+     "fn": 1,
+     "fp": 16
+    },
+    "improved": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 33
+    },
+    "baseline": {
+     "tp": 846,
+     "fn": 1,
+     "fp": 15
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 846,
+     "fn": 1,
+     "fp": 16
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 846,
+     "fn": 1,
+     "fp": 16
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 846,
+     "fn": 1,
+     "fp": 19
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 846,
+     "fn": 1,
+     "fp": 16
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 846,
+     "fn": 1,
+     "fp": 18
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 846,
+     "fn": 1,
+     "fp": 22
+    }
+   },
+   "114": {
+    "robust": {
+     "tp": 543,
+     "fn": 9,
+     "fp": 125
+    },
+    "improved": {
+     "tp": 545,
+     "fn": 7,
+     "fp": 212
+    },
+    "baseline": {
+     "tp": 472,
+     "fn": 80,
+     "fp": 86
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 543,
+     "fn": 9,
+     "fp": 125
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 543,
+     "fn": 9,
+     "fp": 125
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 543,
+     "fn": 9,
+     "fp": 126
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 543,
+     "fn": 9,
+     "fp": 125
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 543,
+     "fn": 9,
+     "fp": 125
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 543,
+     "fn": 9,
+     "fp": 128
+    }
+   },
+   "115": {
+    "robust": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 67
+    },
+    "improved": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 134
+    },
+    "baseline": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 51
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 68
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 75
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 82
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 67
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 71
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 83
+    }
+   },
+   "116": {
+    "robust": {
+     "tp": 790,
+     "fn": 1,
+     "fp": 28
+    },
+    "improved": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 42
+    },
+    "baseline": {
+     "tp": 788,
+     "fn": 3,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 790,
+     "fn": 1,
+     "fp": 30
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 790,
+     "fn": 1,
+     "fp": 34
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 36
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 790,
+     "fn": 1,
+     "fp": 31
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 34
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 37
+    }
+   },
+   "118": {
+    "robust": {
+     "tp": 756,
+     "fn": 6,
+     "fp": 59
+    },
+    "improved": {
+     "tp": 754,
+     "fn": 8,
+     "fp": 92
+    },
+    "baseline": {
+     "tp": 754,
+     "fn": 8,
+     "fp": 55
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 756,
+     "fn": 6,
+     "fp": 59
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 756,
+     "fn": 6,
+     "fp": 60
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 756,
+     "fn": 6,
+     "fp": 63
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 756,
+     "fn": 6,
+     "fp": 59
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 756,
+     "fn": 6,
+     "fp": 59
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 755,
+     "fn": 7,
+     "fp": 65
+    }
+   },
+   "119": {
+    "robust": {
+     "tp": 645,
+     "fn": 9,
+     "fp": 43
+    },
+    "improved": {
+     "tp": 653,
+     "fn": 1,
+     "fp": 129
+    },
+    "baseline": {
+     "tp": 638,
+     "fn": 16,
+     "fp": 25
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 647,
+     "fn": 7,
+     "fp": 43
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 649,
+     "fn": 5,
+     "fp": 49
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 650,
+     "fn": 4,
+     "fp": 59
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 646,
+     "fn": 8,
+     "fp": 43
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 648,
+     "fn": 6,
+     "fp": 50
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 650,
+     "fn": 4,
+     "fp": 61
+    }
+   },
+   "122": {
+    "robust": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 19
+    },
+    "improved": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 43
+    },
+    "baseline": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 15
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 19
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 22
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 27
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 20
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 21
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 28
+    }
+   },
+   "124": {
+    "robust": {
+     "tp": 515,
+     "fn": 5,
+     "fp": 67
+    },
+    "improved": {
+     "tp": 519,
+     "fn": 1,
+     "fp": 186
+    },
+    "baseline": {
+     "tp": 512,
+     "fn": 8,
+     "fp": 48
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 515,
+     "fn": 5,
+     "fp": 69
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 515,
+     "fn": 5,
+     "fp": 85
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 515,
+     "fn": 5,
+     "fp": 95
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 515,
+     "fn": 5,
+     "fp": 72
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 515,
+     "fn": 5,
+     "fp": 80
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 515,
+     "fn": 5,
+     "fp": 93
+    }
+   },
+   "201": {
+    "robust": {
+     "tp": 739,
+     "fn": 15,
+     "fp": 35
+    },
+    "improved": {
+     "tp": 748,
+     "fn": 6,
+     "fp": 138
+    },
+    "baseline": {
+     "tp": 731,
+     "fn": 23,
+     "fp": 13
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 739,
+     "fn": 15,
+     "fp": 35
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 741,
+     "fn": 13,
+     "fp": 48
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 743,
+     "fn": 11,
+     "fp": 57
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 739,
+     "fn": 15,
+     "fp": 35
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 739,
+     "fn": 15,
+     "fp": 41
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 742,
+     "fn": 12,
+     "fp": 54
+    }
+   },
+   "202": {
+    "robust": {
+     "tp": 528,
+     "fn": 3,
+     "fp": 63
+    },
+    "improved": {
+     "tp": 529,
+     "fn": 2,
+     "fp": 139
+    },
+    "baseline": {
+     "tp": 524,
+     "fn": 7,
+     "fp": 36
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 528,
+     "fn": 3,
+     "fp": 63
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 528,
+     "fn": 3,
+     "fp": 65
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 528,
+     "fn": 3,
+     "fp": 79
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 528,
+     "fn": 3,
+     "fp": 63
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 528,
+     "fn": 3,
+     "fp": 65
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 528,
+     "fn": 3,
+     "fp": 78
+    }
+   },
+   "203": {
+    "robust": {
+     "tp": 918,
+     "fn": 71,
+     "fp": 27
+    },
+    "improved": {
+     "tp": 967,
+     "fn": 22,
+     "fp": 94
+    },
+    "baseline": {
+     "tp": 880,
+     "fn": 109,
+     "fp": 25
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 918,
+     "fn": 71,
+     "fp": 27
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 921,
+     "fn": 68,
+     "fp": 29
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 928,
+     "fn": 61,
+     "fp": 36
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 918,
+     "fn": 71,
+     "fp": 27
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 920,
+     "fn": 69,
+     "fp": 29
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 933,
+     "fn": 56,
+     "fp": 36
+    }
+   },
+   "205": {
+    "robust": {
+     "tp": 915,
+     "fn": 2,
+     "fp": 24
+    },
+    "improved": {
+     "tp": 914,
+     "fn": 3,
+     "fp": 52
+    },
+    "baseline": {
+     "tp": 912,
+     "fn": 5,
+     "fp": 17
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 915,
+     "fn": 2,
+     "fp": 24
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 914,
+     "fn": 3,
+     "fp": 28
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 914,
+     "fn": 3,
+     "fp": 32
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 915,
+     "fn": 2,
+     "fp": 24
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 914,
+     "fn": 3,
+     "fp": 28
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 914,
+     "fn": 3,
+     "fp": 33
+    }
+   },
+   "207": {
+    "robust": {
+     "tp": 594,
+     "fn": 54,
+     "fp": 66
+    },
+    "improved": {
+     "tp": 644,
+     "fn": 4,
+     "fp": 166
+    },
+    "baseline": {
+     "tp": 585,
+     "fn": 63,
+     "fp": 60
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 595,
+     "fn": 53,
+     "fp": 66
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 613,
+     "fn": 35,
+     "fp": 70
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 616,
+     "fn": 32,
+     "fp": 77
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 595,
+     "fn": 53,
+     "fp": 66
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 596,
+     "fn": 52,
+     "fp": 67
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 620,
+     "fn": 28,
+     "fp": 85
+    }
+   },
+   "208": {
+    "robust": {
+     "tp": 769,
+     "fn": 236,
+     "fp": 9
+    },
+    "improved": {
+     "tp": 975,
+     "fn": 30,
+     "fp": 39
+    },
+    "baseline": {
+     "tp": 695,
+     "fn": 310,
+     "fp": 11
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 769,
+     "fn": 236,
+     "fp": 9
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 782,
+     "fn": 223,
+     "fp": 10
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 820,
+     "fn": 185,
+     "fp": 12
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 769,
+     "fn": 236,
+     "fp": 9
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 784,
+     "fn": 221,
+     "fp": 10
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 828,
+     "fn": 177,
+     "fp": 14
+    }
+   },
+   "209": {
+    "robust": {
+     "tp": 1012,
+     "fn": 4,
+     "fp": 19
+    },
+    "improved": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 35
+    },
+    "baseline": {
+     "tp": 1012,
+     "fn": 4,
+     "fp": 19
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1012,
+     "fn": 4,
+     "fp": 19
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1013,
+     "fn": 3,
+     "fp": 21
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1013,
+     "fn": 3,
+     "fp": 25
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1012,
+     "fn": 4,
+     "fp": 19
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1013,
+     "fn": 3,
+     "fp": 21
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1014,
+     "fn": 2,
+     "fp": 24
+    }
+   },
+   "215": {
+    "robust": {
+     "tp": 1107,
+     "fn": 15,
+     "fp": 6
+    },
+    "improved": {
+     "tp": 1120,
+     "fn": 2,
+     "fp": 14
+    },
+    "baseline": {
+     "tp": 1111,
+     "fn": 11,
+     "fp": 5
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1107,
+     "fn": 15,
+     "fp": 6
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1107,
+     "fn": 15,
+     "fp": 6
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1117,
+     "fn": 5,
+     "fp": 7
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1107,
+     "fn": 15,
+     "fp": 6
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1113,
+     "fn": 9,
+     "fp": 7
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1117,
+     "fn": 5,
+     "fp": 8
+    }
+   },
+   "220": {
+    "robust": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 63
+    },
+    "improved": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 110
+    },
+    "baseline": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 47
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 63
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 71
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 80
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 64
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 73
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 77
+    }
+   },
+   "223": {
+    "robust": {
+     "tp": 826,
+     "fn": 7,
+     "fp": 39
+    },
+    "improved": {
+     "tp": 829,
+     "fn": 4,
+     "fp": 63
+    },
+    "baseline": {
+     "tp": 822,
+     "fn": 11,
+     "fp": 32
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 826,
+     "fn": 7,
+     "fp": 40
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 826,
+     "fn": 7,
+     "fp": 48
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 827,
+     "fn": 6,
+     "fp": 48
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 826,
+     "fn": 7,
+     "fp": 44
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 826,
+     "fn": 7,
+     "fp": 48
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 827,
+     "fn": 6,
+     "fp": 49
+    }
+   },
+   "230": {
+    "robust": {
+     "tp": 721,
+     "fn": 1,
+     "fp": 43
+    },
+    "improved": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 82
+    },
+    "baseline": {
+     "tp": 721,
+     "fn": 1,
+     "fp": 26
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 721,
+     "fn": 1,
+     "fp": 43
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 721,
+     "fn": 1,
+     "fp": 47
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 56
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 721,
+     "fn": 1,
+     "fp": 45
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 721,
+     "fn": 1,
+     "fp": 48
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 721,
+     "fn": 1,
+     "fp": 53
+    }
+   }
+  },
+  "muscle_3db": {
+   "101": {
+    "robust": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 124
+    },
+    "improved": {
+     "tp": 633,
+     "fn": 7,
+     "fp": 249
+    },
+    "baseline": {
+     "tp": 630,
+     "fn": 10,
+     "fp": 114
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 125
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 133
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 143
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 128
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 133
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 143
+    }
+   },
+   "105": {
+    "robust": {
+     "tp": 815,
+     "fn": 11,
+     "fp": 83
+    },
+    "improved": {
+     "tp": 820,
+     "fn": 6,
+     "fp": 124
+    },
+    "baseline": {
+     "tp": 814,
+     "fn": 12,
+     "fp": 77
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 815,
+     "fn": 11,
+     "fp": 83
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 817,
+     "fn": 9,
+     "fp": 85
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 817,
+     "fn": 9,
+     "fp": 89
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 815,
+     "fn": 11,
+     "fp": 83
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 815,
+     "fn": 11,
+     "fp": 84
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 817,
+     "fn": 9,
+     "fp": 87
+    }
+   },
+   "106": {
+    "robust": {
+     "tp": 611,
+     "fn": 31,
+     "fp": 121
+    },
+    "improved": {
+     "tp": 628,
+     "fn": 14,
+     "fp": 234
+    },
+    "baseline": {
+     "tp": 597,
+     "fn": 45,
+     "fp": 107
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 611,
+     "fn": 31,
+     "fp": 121
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 615,
+     "fn": 27,
+     "fp": 127
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 617,
+     "fn": 25,
+     "fp": 135
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 611,
+     "fn": 31,
+     "fp": 122
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 613,
+     "fn": 29,
+     "fp": 129
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 615,
+     "fn": 27,
+     "fp": 140
+    }
+   },
+   "108": {
+    "robust": {
+     "tp": 516,
+     "fn": 41,
+     "fp": 208
+    },
+    "improved": {
+     "tp": 536,
+     "fn": 21,
+     "fp": 366
+    },
+    "baseline": {
+     "tp": 513,
+     "fn": 44,
+     "fp": 204
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 516,
+     "fn": 41,
+     "fp": 209
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 517,
+     "fn": 40,
+     "fp": 211
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 520,
+     "fn": 37,
+     "fp": 217
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 516,
+     "fn": 41,
+     "fp": 209
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 516,
+     "fn": 41,
+     "fp": 209
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 518,
+     "fn": 39,
+     "fp": 211
+    }
+   },
+   "109": {
+    "robust": {
+     "tp": 824,
+     "fn": 25,
+     "fp": 131
+    },
+    "improved": {
+     "tp": 833,
+     "fn": 16,
+     "fp": 162
+    },
+    "baseline": {
+     "tp": 824,
+     "fn": 25,
+     "fp": 133
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 824,
+     "fn": 25,
+     "fp": 131
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 824,
+     "fn": 25,
+     "fp": 131
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 826,
+     "fn": 23,
+     "fp": 131
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 824,
+     "fn": 25,
+     "fp": 131
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 825,
+     "fn": 24,
+     "fp": 131
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 826,
+     "fn": 23,
+     "fp": 131
+    }
+   },
+   "112": {
+    "robust": {
+     "tp": 840,
+     "fn": 7,
+     "fp": 64
+    },
+    "improved": {
+     "tp": 844,
+     "fn": 3,
+     "fp": 113
+    },
+    "baseline": {
+     "tp": 839,
+     "fn": 8,
+     "fp": 64
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 840,
+     "fn": 7,
+     "fp": 64
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 840,
+     "fn": 7,
+     "fp": 64
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 841,
+     "fn": 6,
+     "fp": 71
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 840,
+     "fn": 7,
+     "fp": 64
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 840,
+     "fn": 7,
+     "fp": 66
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 840,
+     "fn": 7,
+     "fp": 70
+    }
+   },
+   "114": {
+    "robust": {
+     "tp": 524,
+     "fn": 28,
+     "fp": 209
+    },
+    "improved": {
+     "tp": 535,
+     "fn": 17,
+     "fp": 368
+    },
+    "baseline": {
+     "tp": 459,
+     "fn": 93,
+     "fp": 163
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 524,
+     "fn": 28,
+     "fp": 209
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 525,
+     "fn": 27,
+     "fp": 210
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 527,
+     "fn": 25,
+     "fp": 218
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 525,
+     "fn": 27,
+     "fp": 210
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 525,
+     "fn": 27,
+     "fp": 210
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 532,
+     "fn": 20,
+     "fp": 217
+    }
+   },
+   "115": {
+    "robust": {
+     "tp": 626,
+     "fn": 4,
+     "fp": 136
+    },
+    "improved": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 256
+    },
+    "baseline": {
+     "tp": 625,
+     "fn": 5,
+     "fp": 126
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 626,
+     "fn": 4,
+     "fp": 137
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 627,
+     "fn": 3,
+     "fp": 144
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 627,
+     "fn": 3,
+     "fp": 154
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 626,
+     "fn": 4,
+     "fp": 138
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 626,
+     "fn": 4,
+     "fp": 141
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 151
+    }
+   },
+   "116": {
+    "robust": {
+     "tp": 783,
+     "fn": 8,
+     "fp": 79
+    },
+    "improved": {
+     "tp": 787,
+     "fn": 4,
+     "fp": 132
+    },
+    "baseline": {
+     "tp": 782,
+     "fn": 9,
+     "fp": 70
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 783,
+     "fn": 8,
+     "fp": 79
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 783,
+     "fn": 8,
+     "fp": 83
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 785,
+     "fn": 6,
+     "fp": 94
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 783,
+     "fn": 8,
+     "fp": 80
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 783,
+     "fn": 8,
+     "fp": 84
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 784,
+     "fn": 7,
+     "fp": 88
+    }
+   },
+   "118": {
+    "robust": {
+     "tp": 749,
+     "fn": 13,
+     "fp": 129
+    },
+    "improved": {
+     "tp": 752,
+     "fn": 10,
+     "fp": 185
+    },
+    "baseline": {
+     "tp": 746,
+     "fn": 16,
+     "fp": 127
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 749,
+     "fn": 13,
+     "fp": 129
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 749,
+     "fn": 13,
+     "fp": 132
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 750,
+     "fn": 12,
+     "fp": 139
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 749,
+     "fn": 13,
+     "fp": 129
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 749,
+     "fn": 13,
+     "fp": 129
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 749,
+     "fn": 13,
+     "fp": 135
+    }
+   },
+   "119": {
+    "robust": {
+     "tp": 640,
+     "fn": 14,
+     "fp": 107
+    },
+    "improved": {
+     "tp": 652,
+     "fn": 2,
+     "fp": 217
+    },
+    "baseline": {
+     "tp": 631,
+     "fn": 23,
+     "fp": 95
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 641,
+     "fn": 13,
+     "fp": 108
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 644,
+     "fn": 10,
+     "fp": 115
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 644,
+     "fn": 10,
+     "fp": 127
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 640,
+     "fn": 14,
+     "fp": 107
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 643,
+     "fn": 11,
+     "fp": 112
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 646,
+     "fn": 8,
+     "fp": 126
+    }
+   },
+   "122": {
+    "robust": {
+     "tp": 823,
+     "fn": 6,
+     "fp": 76
+    },
+    "improved": {
+     "tp": 825,
+     "fn": 4,
+     "fp": 121
+    },
+    "baseline": {
+     "tp": 822,
+     "fn": 7,
+     "fp": 71
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 823,
+     "fn": 6,
+     "fp": 76
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 823,
+     "fn": 6,
+     "fp": 78
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 823,
+     "fn": 6,
+     "fp": 87
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 823,
+     "fn": 6,
+     "fp": 76
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 823,
+     "fn": 6,
+     "fp": 78
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 825,
+     "fn": 4,
+     "fp": 85
+    }
+   },
+   "124": {
+    "robust": {
+     "tp": 509,
+     "fn": 11,
+     "fp": 139
+    },
+    "improved": {
+     "tp": 515,
+     "fn": 5,
+     "fp": 358
+    },
+    "baseline": {
+     "tp": 504,
+     "fn": 16,
+     "fp": 117
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 510,
+     "fn": 10,
+     "fp": 144
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 509,
+     "fn": 11,
+     "fp": 150
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 510,
+     "fn": 10,
+     "fp": 175
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 509,
+     "fn": 11,
+     "fp": 141
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 510,
+     "fn": 10,
+     "fp": 152
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 511,
+     "fn": 9,
+     "fp": 168
+    }
+   },
+   "201": {
+    "robust": {
+     "tp": 726,
+     "fn": 28,
+     "fp": 87
+    },
+    "improved": {
+     "tp": 742,
+     "fn": 12,
+     "fp": 217
+    },
+    "baseline": {
+     "tp": 721,
+     "fn": 33,
+     "fp": 77
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 726,
+     "fn": 28,
+     "fp": 87
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 727,
+     "fn": 27,
+     "fp": 101
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 729,
+     "fn": 25,
+     "fp": 108
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 726,
+     "fn": 28,
+     "fp": 94
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 728,
+     "fn": 26,
+     "fp": 100
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 729,
+     "fn": 25,
+     "fp": 110
+    }
+   },
+   "202": {
+    "robust": {
+     "tp": 527,
+     "fn": 4,
+     "fp": 142
+    },
+    "improved": {
+     "tp": 528,
+     "fn": 3,
+     "fp": 264
+    },
+    "baseline": {
+     "tp": 523,
+     "fn": 8,
+     "fp": 126
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 527,
+     "fn": 4,
+     "fp": 142
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 527,
+     "fn": 4,
+     "fp": 151
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 527,
+     "fn": 4,
+     "fp": 162
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 527,
+     "fn": 4,
+     "fp": 143
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 527,
+     "fn": 4,
+     "fp": 147
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 527,
+     "fn": 4,
+     "fp": 160
+    }
+   },
+   "203": {
+    "robust": {
+     "tp": 895,
+     "fn": 94,
+     "fp": 77
+    },
+    "improved": {
+     "tp": 959,
+     "fn": 30,
+     "fp": 156
+    },
+    "baseline": {
+     "tp": 862,
+     "fn": 127,
+     "fp": 78
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 896,
+     "fn": 93,
+     "fp": 77
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 897,
+     "fn": 92,
+     "fp": 79
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 913,
+     "fn": 76,
+     "fp": 86
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 896,
+     "fn": 93,
+     "fp": 77
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 897,
+     "fn": 92,
+     "fp": 80
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 907,
+     "fn": 82,
+     "fp": 87
+    }
+   },
+   "205": {
+    "robust": {
+     "tp": 899,
+     "fn": 18,
+     "fp": 67
+    },
+    "improved": {
+     "tp": 910,
+     "fn": 7,
+     "fp": 107
+    },
+    "baseline": {
+     "tp": 897,
+     "fn": 20,
+     "fp": 63
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 900,
+     "fn": 17,
+     "fp": 67
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 900,
+     "fn": 17,
+     "fp": 70
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 904,
+     "fn": 13,
+     "fp": 78
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 899,
+     "fn": 18,
+     "fp": 67
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 901,
+     "fn": 16,
+     "fp": 70
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 903,
+     "fn": 14,
+     "fp": 73
+    }
+   },
+   "207": {
+    "robust": {
+     "tp": 593,
+     "fn": 55,
+     "fp": 131
+    },
+    "improved": {
+     "tp": 636,
+     "fn": 12,
+     "fp": 231
+    },
+    "baseline": {
+     "tp": 580,
+     "fn": 68,
+     "fp": 124
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 593,
+     "fn": 55,
+     "fp": 131
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 602,
+     "fn": 46,
+     "fp": 133
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 608,
+     "fn": 40,
+     "fp": 139
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 594,
+     "fn": 54,
+     "fp": 131
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 603,
+     "fn": 45,
+     "fp": 134
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 609,
+     "fn": 39,
+     "fp": 139
+    }
+   },
+   "208": {
+    "robust": {
+     "tp": 778,
+     "fn": 227,
+     "fp": 44
+    },
+    "improved": {
+     "tp": 975,
+     "fn": 30,
+     "fp": 88
+    },
+    "baseline": {
+     "tp": 704,
+     "fn": 301,
+     "fp": 53
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 778,
+     "fn": 227,
+     "fp": 44
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 785,
+     "fn": 220,
+     "fp": 44
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 818,
+     "fn": 187,
+     "fp": 50
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 783,
+     "fn": 222,
+     "fp": 44
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 794,
+     "fn": 211,
+     "fp": 46
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 827,
+     "fn": 178,
+     "fp": 56
+    }
+   },
+   "209": {
+    "robust": {
+     "tp": 1000,
+     "fn": 16,
+     "fp": 71
+    },
+    "improved": {
+     "tp": 1008,
+     "fn": 8,
+     "fp": 103
+    },
+    "baseline": {
+     "tp": 1000,
+     "fn": 16,
+     "fp": 70
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1000,
+     "fn": 16,
+     "fp": 71
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1000,
+     "fn": 16,
+     "fp": 72
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1001,
+     "fn": 15,
+     "fp": 75
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1000,
+     "fn": 16,
+     "fp": 71
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1000,
+     "fn": 16,
+     "fp": 72
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1001,
+     "fn": 15,
+     "fp": 75
+    }
+   },
+   "215": {
+    "robust": {
+     "tp": 1088,
+     "fn": 34,
+     "fp": 23
+    },
+    "improved": {
+     "tp": 1111,
+     "fn": 11,
+     "fp": 42
+    },
+    "baseline": {
+     "tp": 1093,
+     "fn": 29,
+     "fp": 26
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1088,
+     "fn": 34,
+     "fp": 23
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1088,
+     "fn": 34,
+     "fp": 23
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1098,
+     "fn": 24,
+     "fp": 26
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1088,
+     "fn": 34,
+     "fp": 23
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1090,
+     "fn": 32,
+     "fp": 23
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1098,
+     "fn": 24,
+     "fp": 25
+    }
+   },
+   "220": {
+    "robust": {
+     "tp": 684,
+     "fn": 9,
+     "fp": 132
+    },
+    "improved": {
+     "tp": 688,
+     "fn": 5,
+     "fp": 211
+    },
+    "baseline": {
+     "tp": 683,
+     "fn": 10,
+     "fp": 123
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 684,
+     "fn": 9,
+     "fp": 134
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 684,
+     "fn": 9,
+     "fp": 139
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 685,
+     "fn": 8,
+     "fp": 150
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 684,
+     "fn": 9,
+     "fp": 133
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 684,
+     "fn": 9,
+     "fp": 140
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 685,
+     "fn": 8,
+     "fp": 149
+    }
+   },
+   "223": {
+    "robust": {
+     "tp": 814,
+     "fn": 19,
+     "fp": 86
+    },
+    "improved": {
+     "tp": 824,
+     "fn": 9,
+     "fp": 153
+    },
+    "baseline": {
+     "tp": 810,
+     "fn": 23,
+     "fp": 84
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 814,
+     "fn": 19,
+     "fp": 87
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 814,
+     "fn": 19,
+     "fp": 87
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 816,
+     "fn": 17,
+     "fp": 105
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 814,
+     "fn": 19,
+     "fp": 87
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 814,
+     "fn": 19,
+     "fp": 87
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 815,
+     "fn": 18,
+     "fp": 97
+    }
+   },
+   "230": {
+    "robust": {
+     "tp": 712,
+     "fn": 10,
+     "fp": 103
+    },
+    "improved": {
+     "tp": 714,
+     "fn": 8,
+     "fp": 181
+    },
+    "baseline": {
+     "tp": 711,
+     "fn": 11,
+     "fp": 96
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 712,
+     "fn": 10,
+     "fp": 103
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 712,
+     "fn": 10,
+     "fp": 108
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 712,
+     "fn": 10,
+     "fp": 118
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 712,
+     "fn": 10,
+     "fp": 105
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 712,
+     "fn": 10,
+     "fp": 106
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 711,
+     "fn": 11,
+     "fp": 113
+    }
+   }
+  },
+  "muscle_0db": {
+   "101": {
+    "robust": {
+     "tp": 608,
+     "fn": 32,
+     "fp": 206
+    },
+    "improved": {
+     "tp": 621,
+     "fn": 19,
+     "fp": 330
+    },
+    "baseline": {
+     "tp": 600,
+     "fn": 40,
+     "fp": 202
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 608,
+     "fn": 32,
+     "fp": 206
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 610,
+     "fn": 30,
+     "fp": 208
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 611,
+     "fn": 29,
+     "fp": 219
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 608,
+     "fn": 32,
+     "fp": 206
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 610,
+     "fn": 30,
+     "fp": 211
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 611,
+     "fn": 29,
+     "fp": 219
+    }
+   },
+   "105": {
+    "robust": {
+     "tp": 803,
+     "fn": 23,
+     "fp": 142
+    },
+    "improved": {
+     "tp": 810,
+     "fn": 16,
+     "fp": 203
+    },
+    "baseline": {
+     "tp": 798,
+     "fn": 28,
+     "fp": 141
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 803,
+     "fn": 23,
+     "fp": 142
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 805,
+     "fn": 21,
+     "fp": 143
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 806,
+     "fn": 20,
+     "fp": 149
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 803,
+     "fn": 23,
+     "fp": 142
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 804,
+     "fn": 22,
+     "fp": 142
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 804,
+     "fn": 22,
+     "fp": 147
+    }
+   },
+   "106": {
+    "robust": {
+     "tp": 582,
+     "fn": 60,
+     "fp": 186
+    },
+    "improved": {
+     "tp": 618,
+     "fn": 24,
+     "fp": 334
+    },
+    "baseline": {
+     "tp": 568,
+     "fn": 74,
+     "fp": 175
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 582,
+     "fn": 60,
+     "fp": 187
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 587,
+     "fn": 55,
+     "fp": 198
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 588,
+     "fn": 54,
+     "fp": 212
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 582,
+     "fn": 60,
+     "fp": 189
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 582,
+     "fn": 60,
+     "fp": 199
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 589,
+     "fn": 53,
+     "fp": 214
+    }
+   },
+   "108": {
+    "robust": {
+     "tp": 474,
+     "fn": 83,
+     "fp": 266
+    },
+    "improved": {
+     "tp": 527,
+     "fn": 30,
+     "fp": 437
+    },
+    "baseline": {
+     "tp": 474,
+     "fn": 83,
+     "fp": 259
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 476,
+     "fn": 81,
+     "fp": 266
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 479,
+     "fn": 78,
+     "fp": 270
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 485,
+     "fn": 72,
+     "fp": 275
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 478,
+     "fn": 79,
+     "fp": 267
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 478,
+     "fn": 79,
+     "fp": 270
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 485,
+     "fn": 72,
+     "fp": 273
+    }
+   },
+   "109": {
+    "robust": {
+     "tp": 780,
+     "fn": 69,
+     "fp": 180
+    },
+    "improved": {
+     "tp": 821,
+     "fn": 28,
+     "fp": 238
+    },
+    "baseline": {
+     "tp": 779,
+     "fn": 70,
+     "fp": 185
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 780,
+     "fn": 69,
+     "fp": 180
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 785,
+     "fn": 64,
+     "fp": 181
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 798,
+     "fn": 51,
+     "fp": 183
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 782,
+     "fn": 67,
+     "fp": 180
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 785,
+     "fn": 64,
+     "fp": 180
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 796,
+     "fn": 53,
+     "fp": 180
+    }
+   },
+   "112": {
+    "robust": {
+     "tp": 819,
+     "fn": 28,
+     "fp": 130
+    },
+    "improved": {
+     "tp": 831,
+     "fn": 16,
+     "fp": 194
+    },
+    "baseline": {
+     "tp": 812,
+     "fn": 35,
+     "fp": 126
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 819,
+     "fn": 28,
+     "fp": 130
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 820,
+     "fn": 27,
+     "fp": 130
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 821,
+     "fn": 26,
+     "fp": 138
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 819,
+     "fn": 28,
+     "fp": 130
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 820,
+     "fn": 27,
+     "fp": 131
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 821,
+     "fn": 26,
+     "fp": 139
+    }
+   },
+   "114": {
+    "robust": {
+     "tp": 478,
+     "fn": 74,
+     "fp": 254
+    },
+    "improved": {
+     "tp": 523,
+     "fn": 29,
+     "fp": 466
+    },
+    "baseline": {
+     "tp": 422,
+     "fn": 130,
+     "fp": 213
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 480,
+     "fn": 72,
+     "fp": 255
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 483,
+     "fn": 69,
+     "fp": 260
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 488,
+     "fn": 64,
+     "fp": 268
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 478,
+     "fn": 74,
+     "fp": 254
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 483,
+     "fn": 69,
+     "fp": 260
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 495,
+     "fn": 57,
+     "fp": 274
+    }
+   },
+   "115": {
+    "robust": {
+     "tp": 602,
+     "fn": 28,
+     "fp": 208
+    },
+    "improved": {
+     "tp": 617,
+     "fn": 13,
+     "fp": 316
+    },
+    "baseline": {
+     "tp": 599,
+     "fn": 31,
+     "fp": 203
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 605,
+     "fn": 25,
+     "fp": 208
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 608,
+     "fn": 22,
+     "fp": 216
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 609,
+     "fn": 21,
+     "fp": 224
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 606,
+     "fn": 24,
+     "fp": 210
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 606,
+     "fn": 24,
+     "fp": 214
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 609,
+     "fn": 21,
+     "fp": 222
+    }
+   },
+   "116": {
+    "robust": {
+     "tp": 763,
+     "fn": 28,
+     "fp": 130
+    },
+    "improved": {
+     "tp": 780,
+     "fn": 11,
+     "fp": 197
+    },
+    "baseline": {
+     "tp": 756,
+     "fn": 35,
+     "fp": 129
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 763,
+     "fn": 28,
+     "fp": 130
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 765,
+     "fn": 26,
+     "fp": 136
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 767,
+     "fn": 24,
+     "fp": 140
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 763,
+     "fn": 28,
+     "fp": 132
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 765,
+     "fn": 26,
+     "fp": 134
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 766,
+     "fn": 25,
+     "fp": 139
+    }
+   },
+   "118": {
+    "robust": {
+     "tp": 730,
+     "fn": 32,
+     "fp": 187
+    },
+    "improved": {
+     "tp": 745,
+     "fn": 17,
+     "fp": 260
+    },
+    "baseline": {
+     "tp": 727,
+     "fn": 35,
+     "fp": 185
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 730,
+     "fn": 32,
+     "fp": 187
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 730,
+     "fn": 32,
+     "fp": 189
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 734,
+     "fn": 28,
+     "fp": 193
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 730,
+     "fn": 32,
+     "fp": 187
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 732,
+     "fn": 30,
+     "fp": 187
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 734,
+     "fn": 28,
+     "fp": 194
+    }
+   },
+   "119": {
+    "robust": {
+     "tp": 624,
+     "fn": 30,
+     "fp": 183
+    },
+    "improved": {
+     "tp": 642,
+     "fn": 12,
+     "fp": 306
+    },
+    "baseline": {
+     "tp": 607,
+     "fn": 47,
+     "fp": 176
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 624,
+     "fn": 30,
+     "fp": 184
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 627,
+     "fn": 27,
+     "fp": 189
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 630,
+     "fn": 24,
+     "fp": 199
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 624,
+     "fn": 30,
+     "fp": 184
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 626,
+     "fn": 28,
+     "fp": 189
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 631,
+     "fn": 23,
+     "fp": 198
+    }
+   },
+   "122": {
+    "robust": {
+     "tp": 806,
+     "fn": 23,
+     "fp": 147
+    },
+    "improved": {
+     "tp": 816,
+     "fn": 13,
+     "fp": 198
+    },
+    "baseline": {
+     "tp": 801,
+     "fn": 28,
+     "fp": 146
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 806,
+     "fn": 23,
+     "fp": 147
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 806,
+     "fn": 23,
+     "fp": 149
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 807,
+     "fn": 22,
+     "fp": 153
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 806,
+     "fn": 23,
+     "fp": 147
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 806,
+     "fn": 23,
+     "fp": 148
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 808,
+     "fn": 21,
+     "fp": 151
+    }
+   },
+   "124": {
+    "robust": {
+     "tp": 498,
+     "fn": 22,
+     "fp": 234
+    },
+    "improved": {
+     "tp": 508,
+     "fn": 12,
+     "fp": 430
+    },
+    "baseline": {
+     "tp": 491,
+     "fn": 29,
+     "fp": 220
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 498,
+     "fn": 22,
+     "fp": 236
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 499,
+     "fn": 21,
+     "fp": 242
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 502,
+     "fn": 18,
+     "fp": 251
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 498,
+     "fn": 22,
+     "fp": 236
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 499,
+     "fn": 21,
+     "fp": 241
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 502,
+     "fn": 18,
+     "fp": 248
+    }
+   },
+   "201": {
+    "robust": {
+     "tp": 716,
+     "fn": 38,
+     "fp": 173
+    },
+    "improved": {
+     "tp": 736,
+     "fn": 18,
+     "fp": 285
+    },
+    "baseline": {
+     "tp": 706,
+     "fn": 48,
+     "fp": 161
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 717,
+     "fn": 37,
+     "fp": 173
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 720,
+     "fn": 34,
+     "fp": 180
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 723,
+     "fn": 31,
+     "fp": 195
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 718,
+     "fn": 36,
+     "fp": 173
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 719,
+     "fn": 35,
+     "fp": 181
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 723,
+     "fn": 31,
+     "fp": 193
+    }
+   },
+   "202": {
+    "robust": {
+     "tp": 515,
+     "fn": 16,
+     "fp": 219
+    },
+    "improved": {
+     "tp": 519,
+     "fn": 12,
+     "fp": 387
+    },
+    "baseline": {
+     "tp": 507,
+     "fn": 24,
+     "fp": 209
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 515,
+     "fn": 16,
+     "fp": 220
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 516,
+     "fn": 15,
+     "fp": 226
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 516,
+     "fn": 15,
+     "fp": 238
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 515,
+     "fn": 16,
+     "fp": 220
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 516,
+     "fn": 15,
+     "fp": 224
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 516,
+     "fn": 15,
+     "fp": 238
+    }
+   },
+   "203": {
+    "robust": {
+     "tp": 856,
+     "fn": 133,
+     "fp": 131
+    },
+    "improved": {
+     "tp": 939,
+     "fn": 50,
+     "fp": 208
+    },
+    "baseline": {
+     "tp": 818,
+     "fn": 171,
+     "fp": 133
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 859,
+     "fn": 130,
+     "fp": 132
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 863,
+     "fn": 126,
+     "fp": 134
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 873,
+     "fn": 116,
+     "fp": 142
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 860,
+     "fn": 129,
+     "fp": 132
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 862,
+     "fn": 127,
+     "fp": 135
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 870,
+     "fn": 119,
+     "fp": 139
+    }
+   },
+   "205": {
+    "robust": {
+     "tp": 874,
+     "fn": 43,
+     "fp": 121
+    },
+    "improved": {
+     "tp": 895,
+     "fn": 22,
+     "fp": 172
+    },
+    "baseline": {
+     "tp": 866,
+     "fn": 51,
+     "fp": 118
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 874,
+     "fn": 43,
+     "fp": 121
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 875,
+     "fn": 42,
+     "fp": 123
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 883,
+     "fn": 34,
+     "fp": 127
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 874,
+     "fn": 43,
+     "fp": 121
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 876,
+     "fn": 41,
+     "fp": 122
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 882,
+     "fn": 35,
+     "fp": 128
+    }
+   },
+   "207": {
+    "robust": {
+     "tp": 567,
+     "fn": 81,
+     "fp": 208
+    },
+    "improved": {
+     "tp": 617,
+     "fn": 31,
+     "fp": 314
+    },
+    "baseline": {
+     "tp": 551,
+     "fn": 97,
+     "fp": 202
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 568,
+     "fn": 80,
+     "fp": 208
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 571,
+     "fn": 77,
+     "fp": 210
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 580,
+     "fn": 68,
+     "fp": 216
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 567,
+     "fn": 81,
+     "fp": 208
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 570,
+     "fn": 78,
+     "fp": 211
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 579,
+     "fn": 69,
+     "fp": 214
+    }
+   },
+   "208": {
+    "robust": {
+     "tp": 780,
+     "fn": 225,
+     "fp": 95
+    },
+    "improved": {
+     "tp": 956,
+     "fn": 49,
+     "fp": 152
+    },
+    "baseline": {
+     "tp": 714,
+     "fn": 291,
+     "fp": 96
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 780,
+     "fn": 225,
+     "fp": 95
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 786,
+     "fn": 219,
+     "fp": 97
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 803,
+     "fn": 202,
+     "fp": 98
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 785,
+     "fn": 220,
+     "fp": 96
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 793,
+     "fn": 212,
+     "fp": 96
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 813,
+     "fn": 192,
+     "fp": 96
+    }
+   },
+   "209": {
+    "robust": {
+     "tp": 956,
+     "fn": 60,
+     "fp": 128
+    },
+    "improved": {
+     "tp": 986,
+     "fn": 30,
+     "fp": 172
+    },
+    "baseline": {
+     "tp": 951,
+     "fn": 65,
+     "fp": 128
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 956,
+     "fn": 60,
+     "fp": 128
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 959,
+     "fn": 57,
+     "fp": 131
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 962,
+     "fn": 54,
+     "fp": 134
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 957,
+     "fn": 59,
+     "fp": 128
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 958,
+     "fn": 58,
+     "fp": 130
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 962,
+     "fn": 54,
+     "fp": 133
+    }
+   },
+   "215": {
+    "robust": {
+     "tp": 1035,
+     "fn": 87,
+     "fp": 53
+    },
+    "improved": {
+     "tp": 1096,
+     "fn": 26,
+     "fp": 87
+    },
+    "baseline": {
+     "tp": 1050,
+     "fn": 72,
+     "fp": 68
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1035,
+     "fn": 87,
+     "fp": 53
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1043,
+     "fn": 79,
+     "fp": 54
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1058,
+     "fn": 64,
+     "fp": 58
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1035,
+     "fn": 87,
+     "fp": 53
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1046,
+     "fn": 76,
+     "fp": 56
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1053,
+     "fn": 69,
+     "fp": 58
+    }
+   },
+   "220": {
+    "robust": {
+     "tp": 652,
+     "fn": 41,
+     "fp": 210
+    },
+    "improved": {
+     "tp": 667,
+     "fn": 26,
+     "fp": 308
+    },
+    "baseline": {
+     "tp": 647,
+     "fn": 46,
+     "fp": 203
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 652,
+     "fn": 41,
+     "fp": 212
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 655,
+     "fn": 38,
+     "fp": 217
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 657,
+     "fn": 36,
+     "fp": 223
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 653,
+     "fn": 40,
+     "fp": 212
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 654,
+     "fn": 39,
+     "fp": 216
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 657,
+     "fn": 36,
+     "fp": 223
+    }
+   },
+   "223": {
+    "robust": {
+     "tp": 760,
+     "fn": 73,
+     "fp": 148
+    },
+    "improved": {
+     "tp": 804,
+     "fn": 29,
+     "fp": 217
+    },
+    "baseline": {
+     "tp": 764,
+     "fn": 69,
+     "fp": 150
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 760,
+     "fn": 73,
+     "fp": 149
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 760,
+     "fn": 73,
+     "fp": 153
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 773,
+     "fn": 60,
+     "fp": 165
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 760,
+     "fn": 73,
+     "fp": 149
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 761,
+     "fn": 72,
+     "fp": 153
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 773,
+     "fn": 60,
+     "fp": 160
+    }
+   },
+   "230": {
+    "robust": {
+     "tp": 681,
+     "fn": 41,
+     "fp": 183
+    },
+    "improved": {
+     "tp": 695,
+     "fn": 27,
+     "fp": 274
+    },
+    "baseline": {
+     "tp": 675,
+     "fn": 47,
+     "fp": 179
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 682,
+     "fn": 40,
+     "fp": 183
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 684,
+     "fn": 38,
+     "fp": 188
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 687,
+     "fn": 35,
+     "fp": 195
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 682,
+     "fn": 40,
+     "fp": 185
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 684,
+     "fn": 38,
+     "fp": 189
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 688,
+     "fn": 34,
+     "fp": 193
+    }
+   }
+  },
+  "electrode_6db": {
+   "101": {
+    "robust": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 20
+    },
+    "improved": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 23
+    },
+    "baseline": {
+     "tp": 637,
+     "fn": 3,
+     "fp": 12
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 23
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 20
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 22
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 23
+    }
+   },
+   "105": {
+    "robust": {
+     "tp": 824,
+     "fn": 2,
+     "fp": 8
+    },
+    "improved": {
+     "tp": 824,
+     "fn": 2,
+     "fp": 12
+    },
+    "baseline": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 7
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 824,
+     "fn": 2,
+     "fp": 8
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 824,
+     "fn": 2,
+     "fp": 8
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 824,
+     "fn": 2,
+     "fp": 11
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 824,
+     "fn": 2,
+     "fp": 8
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 824,
+     "fn": 2,
+     "fp": 10
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 824,
+     "fn": 2,
+     "fp": 11
+    }
+   },
+   "106": {
+    "robust": {
+     "tp": 639,
+     "fn": 3,
+     "fp": 41
+    },
+    "improved": {
+     "tp": 641,
+     "fn": 1,
+     "fp": 71
+    },
+    "baseline": {
+     "tp": 622,
+     "fn": 20,
+     "fp": 21
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 639,
+     "fn": 3,
+     "fp": 41
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 639,
+     "fn": 3,
+     "fp": 41
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 641,
+     "fn": 1,
+     "fp": 42
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 639,
+     "fn": 3,
+     "fp": 41
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 639,
+     "fn": 3,
+     "fp": 41
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 641,
+     "fn": 1,
+     "fp": 45
+    }
+   },
+   "108": {
+    "robust": {
+     "tp": 535,
+     "fn": 22,
+     "fp": 46
+    },
+    "improved": {
+     "tp": 548,
+     "fn": 9,
+     "fp": 89
+    },
+    "baseline": {
+     "tp": 539,
+     "fn": 18,
+     "fp": 53
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 535,
+     "fn": 22,
+     "fp": 46
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 535,
+     "fn": 22,
+     "fp": 46
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 542,
+     "fn": 15,
+     "fp": 52
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 535,
+     "fn": 22,
+     "fp": 46
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 535,
+     "fn": 22,
+     "fp": 46
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 542,
+     "fn": 15,
+     "fp": 54
+    }
+   },
+   "109": {
+    "robust": {
+     "tp": 841,
+     "fn": 8,
+     "fp": 31
+    },
+    "improved": {
+     "tp": 846,
+     "fn": 3,
+     "fp": 42
+    },
+    "baseline": {
+     "tp": 841,
+     "fn": 8,
+     "fp": 31
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 841,
+     "fn": 8,
+     "fp": 31
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 841,
+     "fn": 8,
+     "fp": 31
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 841,
+     "fn": 8,
+     "fp": 35
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 841,
+     "fn": 8,
+     "fp": 31
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 841,
+     "fn": 8,
+     "fp": 32
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 842,
+     "fn": 7,
+     "fp": 37
+    }
+   },
+   "112": {
+    "robust": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 7
+    },
+    "improved": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 12
+    },
+    "baseline": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 4
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 7
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 7
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 8
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 7
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 8
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 10
+    }
+   },
+   "114": {
+    "robust": {
+     "tp": 549,
+     "fn": 3,
+     "fp": 49
+    },
+    "improved": {
+     "tp": 552,
+     "fn": 0,
+     "fp": 96
+    },
+    "baseline": {
+     "tp": 476,
+     "fn": 76,
+     "fp": 30
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 549,
+     "fn": 3,
+     "fp": 49
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 549,
+     "fn": 3,
+     "fp": 49
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 549,
+     "fn": 3,
+     "fp": 50
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 549,
+     "fn": 3,
+     "fp": 49
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 549,
+     "fn": 3,
+     "fp": 49
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 549,
+     "fn": 3,
+     "fp": 52
+    }
+   },
+   "115": {
+    "robust": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 20
+    },
+    "improved": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 23
+    },
+    "baseline": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 11
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 21
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 20
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 21
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 22
+    }
+   },
+   "116": {
+    "robust": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 4
+    },
+    "improved": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 5
+    },
+    "baseline": {
+     "tp": 790,
+     "fn": 1,
+     "fp": 2
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 4
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 4
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 5
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 4
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 5
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 5
+    }
+   },
+   "118": {
+    "robust": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 26
+    },
+    "improved": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 32
+    },
+    "baseline": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 26
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 26
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 27
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 26
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 27
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 27
+    }
+   },
+   "119": {
+    "robust": {
+     "tp": 652,
+     "fn": 2,
+     "fp": 17
+    },
+    "improved": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 24
+    },
+    "baseline": {
+     "tp": 646,
+     "fn": 8,
+     "fp": 7
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 652,
+     "fn": 2,
+     "fp": 17
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 652,
+     "fn": 2,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 22
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 652,
+     "fn": 2,
+     "fp": 18
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 652,
+     "fn": 2,
+     "fp": 21
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 24
+    }
+   },
+   "122": {
+    "robust": {
+     "tp": 828,
+     "fn": 1,
+     "fp": 3
+    },
+    "improved": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 9
+    },
+    "baseline": {
+     "tp": 828,
+     "fn": 1,
+     "fp": 2
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 828,
+     "fn": 1,
+     "fp": 3
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 3
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 8
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 828,
+     "fn": 1,
+     "fp": 3
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 7
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 8
+    }
+   },
+   "124": {
+    "robust": {
+     "tp": 514,
+     "fn": 6,
+     "fp": 20
+    },
+    "improved": {
+     "tp": 520,
+     "fn": 0,
+     "fp": 33
+    },
+    "baseline": {
+     "tp": 514,
+     "fn": 6,
+     "fp": 15
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 514,
+     "fn": 6,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 514,
+     "fn": 6,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 514,
+     "fn": 6,
+     "fp": 20
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 514,
+     "fn": 6,
+     "fp": 20
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 514,
+     "fn": 6,
+     "fp": 20
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 514,
+     "fn": 6,
+     "fp": 20
+    }
+   },
+   "201": {
+    "robust": {
+     "tp": 743,
+     "fn": 11,
+     "fp": 63
+    },
+    "improved": {
+     "tp": 751,
+     "fn": 3,
+     "fp": 138
+    },
+    "baseline": {
+     "tp": 736,
+     "fn": 18,
+     "fp": 3
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 743,
+     "fn": 11,
+     "fp": 63
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 743,
+     "fn": 11,
+     "fp": 65
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 751,
+     "fn": 3,
+     "fp": 125
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 743,
+     "fn": 11,
+     "fp": 63
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 744,
+     "fn": 10,
+     "fp": 65
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 751,
+     "fn": 3,
+     "fp": 125
+    }
+   },
+   "202": {
+    "robust": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 14
+    },
+    "improved": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 17
+    },
+    "baseline": {
+     "tp": 525,
+     "fn": 6,
+     "fp": 5
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 14
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 15
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 15
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 14
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 15
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 15
+    }
+   },
+   "203": {
+    "robust": {
+     "tp": 941,
+     "fn": 48,
+     "fp": 16
+    },
+    "improved": {
+     "tp": 964,
+     "fn": 25,
+     "fp": 40
+    },
+    "baseline": {
+     "tp": 879,
+     "fn": 110,
+     "fp": 14
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 941,
+     "fn": 48,
+     "fp": 16
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 942,
+     "fn": 47,
+     "fp": 16
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 951,
+     "fn": 38,
+     "fp": 20
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 941,
+     "fn": 48,
+     "fp": 16
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 943,
+     "fn": 46,
+     "fp": 18
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 955,
+     "fn": 34,
+     "fp": 25
+    }
+   },
+   "205": {
+    "robust": {
+     "tp": 912,
+     "fn": 5,
+     "fp": 8
+    },
+    "improved": {
+     "tp": 913,
+     "fn": 4,
+     "fp": 15
+    },
+    "baseline": {
+     "tp": 912,
+     "fn": 5,
+     "fp": 8
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 912,
+     "fn": 5,
+     "fp": 8
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 912,
+     "fn": 5,
+     "fp": 10
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 912,
+     "fn": 5,
+     "fp": 12
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 912,
+     "fn": 5,
+     "fp": 8
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 912,
+     "fn": 5,
+     "fp": 10
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 912,
+     "fn": 5,
+     "fp": 12
+    }
+   },
+   "207": {
+    "robust": {
+     "tp": 640,
+     "fn": 8,
+     "fp": 62
+    },
+    "improved": {
+     "tp": 639,
+     "fn": 9,
+     "fp": 94
+    },
+    "baseline": {
+     "tp": 577,
+     "fn": 71,
+     "fp": 26
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 640,
+     "fn": 8,
+     "fp": 62
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 640,
+     "fn": 8,
+     "fp": 63
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 639,
+     "fn": 9,
+     "fp": 67
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 640,
+     "fn": 8,
+     "fp": 62
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 640,
+     "fn": 8,
+     "fp": 63
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 638,
+     "fn": 10,
+     "fp": 72
+    }
+   },
+   "208": {
+    "robust": {
+     "tp": 831,
+     "fn": 174,
+     "fp": 6
+    },
+    "improved": {
+     "tp": 982,
+     "fn": 23,
+     "fp": 22
+    },
+    "baseline": {
+     "tp": 693,
+     "fn": 312,
+     "fp": 5
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 831,
+     "fn": 174,
+     "fp": 6
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 837,
+     "fn": 168,
+     "fp": 6
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 898,
+     "fn": 107,
+     "fp": 9
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 832,
+     "fn": 173,
+     "fp": 6
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 863,
+     "fn": 142,
+     "fp": 7
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 938,
+     "fn": 67,
+     "fp": 16
+    }
+   },
+   "209": {
+    "robust": {
+     "tp": 1014,
+     "fn": 2,
+     "fp": 6
+    },
+    "improved": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 9
+    },
+    "baseline": {
+     "tp": 1014,
+     "fn": 2,
+     "fp": 6
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1014,
+     "fn": 2,
+     "fp": 6
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1014,
+     "fn": 2,
+     "fp": 6
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1014,
+     "fn": 2,
+     "fp": 7
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1014,
+     "fn": 2,
+     "fp": 6
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1014,
+     "fn": 2,
+     "fp": 6
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1014,
+     "fn": 2,
+     "fp": 7
+    }
+   },
+   "215": {
+    "robust": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 3
+    },
+    "improved": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 5
+    },
+    "baseline": {
+     "tp": 1116,
+     "fn": 6,
+     "fp": 3
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 3
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 3
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 4
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 3
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 4
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 4
+    }
+   },
+   "220": {
+    "robust": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 29
+    },
+    "improved": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 34
+    },
+    "baseline": {
+     "tp": 691,
+     "fn": 2,
+     "fp": 17
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 29
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 31
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 32
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 29
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 32
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 33
+    }
+   },
+   "223": {
+    "robust": {
+     "tp": 828,
+     "fn": 5,
+     "fp": 22
+    },
+    "improved": {
+     "tp": 832,
+     "fn": 1,
+     "fp": 27
+    },
+    "baseline": {
+     "tp": 815,
+     "fn": 18,
+     "fp": 19
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 828,
+     "fn": 5,
+     "fp": 22
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 828,
+     "fn": 5,
+     "fp": 22
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 831,
+     "fn": 2,
+     "fp": 23
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 828,
+     "fn": 5,
+     "fp": 22
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 830,
+     "fn": 3,
+     "fp": 23
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 831,
+     "fn": 2,
+     "fp": 23
+    }
+   },
+   "230": {
+    "robust": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 25
+    },
+    "improved": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 29
+    },
+    "baseline": {
+     "tp": 719,
+     "fn": 3,
+     "fp": 18
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 25
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 25
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 26
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 25
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 26
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 26
+    }
+   }
+  },
+  "electrode_3db": {
+   "101": {
+    "robust": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 59
+    },
+    "improved": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 92
+    },
+    "baseline": {
+     "tp": 637,
+     "fn": 3,
+     "fp": 47
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 59
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 60
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 71
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 59
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 63
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 638,
+     "fn": 2,
+     "fp": 75
+    }
+   },
+   "105": {
+    "robust": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 34
+    },
+    "improved": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 50
+    },
+    "baseline": {
+     "tp": 819,
+     "fn": 7,
+     "fp": 25
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 34
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 34
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 36
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 34
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 34
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 823,
+     "fn": 3,
+     "fp": 44
+    }
+   },
+   "106": {
+    "robust": {
+     "tp": 631,
+     "fn": 11,
+     "fp": 68
+    },
+    "improved": {
+     "tp": 636,
+     "fn": 6,
+     "fp": 132
+    },
+    "baseline": {
+     "tp": 616,
+     "fn": 26,
+     "fp": 62
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 631,
+     "fn": 11,
+     "fp": 68
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 632,
+     "fn": 10,
+     "fp": 68
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 634,
+     "fn": 8,
+     "fp": 83
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 631,
+     "fn": 11,
+     "fp": 68
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 631,
+     "fn": 11,
+     "fp": 69
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 634,
+     "fn": 8,
+     "fp": 88
+    }
+   },
+   "108": {
+    "robust": {
+     "tp": 522,
+     "fn": 35,
+     "fp": 107
+    },
+    "improved": {
+     "tp": 538,
+     "fn": 19,
+     "fp": 301
+    },
+    "baseline": {
+     "tp": 528,
+     "fn": 29,
+     "fp": 131
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 522,
+     "fn": 35,
+     "fp": 107
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 522,
+     "fn": 35,
+     "fp": 108
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 521,
+     "fn": 36,
+     "fp": 118
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 522,
+     "fn": 35,
+     "fp": 107
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 521,
+     "fn": 36,
+     "fp": 110
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 523,
+     "fn": 34,
+     "fp": 117
+    }
+   },
+   "109": {
+    "robust": {
+     "tp": 828,
+     "fn": 21,
+     "fp": 81
+    },
+    "improved": {
+     "tp": 838,
+     "fn": 11,
+     "fp": 99
+    },
+    "baseline": {
+     "tp": 835,
+     "fn": 14,
+     "fp": 87
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 828,
+     "fn": 21,
+     "fp": 81
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 828,
+     "fn": 21,
+     "fp": 81
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 830,
+     "fn": 19,
+     "fp": 83
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 828,
+     "fn": 21,
+     "fp": 81
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 829,
+     "fn": 20,
+     "fp": 81
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 831,
+     "fn": 18,
+     "fp": 87
+    }
+   },
+   "112": {
+    "robust": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 25
+    },
+    "improved": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 40
+    },
+    "baseline": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 21
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 25
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 25
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 27
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 25
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 26
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 34
+    }
+   },
+   "114": {
+    "robust": {
+     "tp": 539,
+     "fn": 13,
+     "fp": 134
+    },
+    "improved": {
+     "tp": 546,
+     "fn": 6,
+     "fp": 257
+    },
+    "baseline": {
+     "tp": 468,
+     "fn": 84,
+     "fp": 104
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 539,
+     "fn": 13,
+     "fp": 134
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 539,
+     "fn": 13,
+     "fp": 134
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 541,
+     "fn": 11,
+     "fp": 137
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 539,
+     "fn": 13,
+     "fp": 134
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 539,
+     "fn": 13,
+     "fp": 134
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 540,
+     "fn": 12,
+     "fp": 141
+    }
+   },
+   "115": {
+    "robust": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 55
+    },
+    "improved": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 120
+    },
+    "baseline": {
+     "tp": 626,
+     "fn": 4,
+     "fp": 50
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 55
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 55
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 64
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 55
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 628,
+     "fn": 2,
+     "fp": 56
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 629,
+     "fn": 1,
+     "fp": 69
+    }
+   },
+   "116": {
+    "robust": {
+     "tp": 790,
+     "fn": 1,
+     "fp": 22
+    },
+    "improved": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 35
+    },
+    "baseline": {
+     "tp": 788,
+     "fn": 3,
+     "fp": 18
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 790,
+     "fn": 1,
+     "fp": 22
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 790,
+     "fn": 1,
+     "fp": 22
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 31
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 790,
+     "fn": 1,
+     "fp": 22
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 27
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 33
+    }
+   },
+   "118": {
+    "robust": {
+     "tp": 760,
+     "fn": 2,
+     "fp": 58
+    },
+    "improved": {
+     "tp": 761,
+     "fn": 1,
+     "fp": 81
+    },
+    "baseline": {
+     "tp": 759,
+     "fn": 3,
+     "fp": 55
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 760,
+     "fn": 2,
+     "fp": 58
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 760,
+     "fn": 2,
+     "fp": 58
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 760,
+     "fn": 2,
+     "fp": 61
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 760,
+     "fn": 2,
+     "fp": 58
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 760,
+     "fn": 2,
+     "fp": 58
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 760,
+     "fn": 2,
+     "fp": 66
+    }
+   },
+   "119": {
+    "robust": {
+     "tp": 651,
+     "fn": 3,
+     "fp": 57
+    },
+    "improved": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 128
+    },
+    "baseline": {
+     "tp": 640,
+     "fn": 14,
+     "fp": 31
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 651,
+     "fn": 3,
+     "fp": 57
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 651,
+     "fn": 3,
+     "fp": 59
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 651,
+     "fn": 3,
+     "fp": 70
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 651,
+     "fn": 3,
+     "fp": 57
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 651,
+     "fn": 3,
+     "fp": 61
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 653,
+     "fn": 1,
+     "fp": 75
+    }
+   },
+   "122": {
+    "robust": {
+     "tp": 826,
+     "fn": 3,
+     "fp": 28
+    },
+    "improved": {
+     "tp": 828,
+     "fn": 1,
+     "fp": 40
+    },
+    "baseline": {
+     "tp": 825,
+     "fn": 4,
+     "fp": 25
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 826,
+     "fn": 3,
+     "fp": 28
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 826,
+     "fn": 3,
+     "fp": 28
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 828,
+     "fn": 1,
+     "fp": 29
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 826,
+     "fn": 3,
+     "fp": 28
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 828,
+     "fn": 1,
+     "fp": 28
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 828,
+     "fn": 1,
+     "fp": 31
+    }
+   },
+   "124": {
+    "robust": {
+     "tp": 508,
+     "fn": 12,
+     "fp": 61
+    },
+    "improved": {
+     "tp": 518,
+     "fn": 2,
+     "fp": 143
+    },
+    "baseline": {
+     "tp": 512,
+     "fn": 8,
+     "fp": 57
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 508,
+     "fn": 12,
+     "fp": 61
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 508,
+     "fn": 12,
+     "fp": 63
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 509,
+     "fn": 11,
+     "fp": 75
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 508,
+     "fn": 12,
+     "fp": 63
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 509,
+     "fn": 11,
+     "fp": 64
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 509,
+     "fn": 11,
+     "fp": 80
+    }
+   },
+   "201": {
+    "robust": {
+     "tp": 742,
+     "fn": 12,
+     "fp": 89
+    },
+    "improved": {
+     "tp": 749,
+     "fn": 5,
+     "fp": 179
+    },
+    "baseline": {
+     "tp": 737,
+     "fn": 17,
+     "fp": 43
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 742,
+     "fn": 12,
+     "fp": 89
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 743,
+     "fn": 11,
+     "fp": 89
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 743,
+     "fn": 11,
+     "fp": 110
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 742,
+     "fn": 12,
+     "fp": 89
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 742,
+     "fn": 12,
+     "fp": 95
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 744,
+     "fn": 10,
+     "fp": 113
+    }
+   },
+   "202": {
+    "robust": {
+     "tp": 529,
+     "fn": 2,
+     "fp": 60
+    },
+    "improved": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 182
+    },
+    "baseline": {
+     "tp": 525,
+     "fn": 6,
+     "fp": 44
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 529,
+     "fn": 2,
+     "fp": 60
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 529,
+     "fn": 2,
+     "fp": 64
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 64
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 529,
+     "fn": 2,
+     "fp": 60
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 64
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 101
+    }
+   },
+   "203": {
+    "robust": {
+     "tp": 908,
+     "fn": 81,
+     "fp": 38
+    },
+    "improved": {
+     "tp": 962,
+     "fn": 27,
+     "fp": 91
+    },
+    "baseline": {
+     "tp": 867,
+     "fn": 122,
+     "fp": 36
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 908,
+     "fn": 81,
+     "fp": 38
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 908,
+     "fn": 81,
+     "fp": 38
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 920,
+     "fn": 69,
+     "fp": 44
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 908,
+     "fn": 81,
+     "fp": 38
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 908,
+     "fn": 81,
+     "fp": 38
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 922,
+     "fn": 67,
+     "fp": 45
+    }
+   },
+   "205": {
+    "robust": {
+     "tp": 909,
+     "fn": 8,
+     "fp": 27
+    },
+    "improved": {
+     "tp": 911,
+     "fn": 6,
+     "fp": 47
+    },
+    "baseline": {
+     "tp": 909,
+     "fn": 8,
+     "fp": 26
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 909,
+     "fn": 8,
+     "fp": 27
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 910,
+     "fn": 7,
+     "fp": 27
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 910,
+     "fn": 7,
+     "fp": 29
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 909,
+     "fn": 8,
+     "fp": 27
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 910,
+     "fn": 7,
+     "fp": 27
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 910,
+     "fn": 7,
+     "fp": 30
+    }
+   },
+   "207": {
+    "robust": {
+     "tp": 606,
+     "fn": 42,
+     "fp": 90
+    },
+    "improved": {
+     "tp": 628,
+     "fn": 20,
+     "fp": 165
+    },
+    "baseline": {
+     "tp": 574,
+     "fn": 74,
+     "fp": 80
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 606,
+     "fn": 42,
+     "fp": 90
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 606,
+     "fn": 42,
+     "fp": 91
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 626,
+     "fn": 22,
+     "fp": 125
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 606,
+     "fn": 42,
+     "fp": 90
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 621,
+     "fn": 27,
+     "fp": 104
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 627,
+     "fn": 21,
+     "fp": 123
+    }
+   },
+   "208": {
+    "robust": {
+     "tp": 769,
+     "fn": 236,
+     "fp": 20
+    },
+    "improved": {
+     "tp": 959,
+     "fn": 46,
+     "fp": 47
+    },
+    "baseline": {
+     "tp": 712,
+     "fn": 293,
+     "fp": 23
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 769,
+     "fn": 236,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 770,
+     "fn": 235,
+     "fp": 20
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 811,
+     "fn": 194,
+     "fp": 25
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 769,
+     "fn": 236,
+     "fp": 20
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 781,
+     "fn": 224,
+     "fp": 22
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 851,
+     "fn": 154,
+     "fp": 28
+    }
+   },
+   "209": {
+    "robust": {
+     "tp": 1009,
+     "fn": 7,
+     "fp": 23
+    },
+    "improved": {
+     "tp": 1013,
+     "fn": 3,
+     "fp": 32
+    },
+    "baseline": {
+     "tp": 1008,
+     "fn": 8,
+     "fp": 23
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1009,
+     "fn": 7,
+     "fp": 23
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1009,
+     "fn": 7,
+     "fp": 23
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1009,
+     "fn": 7,
+     "fp": 24
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1009,
+     "fn": 7,
+     "fp": 23
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1009,
+     "fn": 7,
+     "fp": 23
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1010,
+     "fn": 6,
+     "fp": 24
+    }
+   },
+   "215": {
+    "robust": {
+     "tp": 1120,
+     "fn": 2,
+     "fp": 10
+    },
+    "improved": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 15
+    },
+    "baseline": {
+     "tp": 1115,
+     "fn": 7,
+     "fp": 11
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1120,
+     "fn": 2,
+     "fp": 10
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1120,
+     "fn": 2,
+     "fp": 10
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1120,
+     "fn": 2,
+     "fp": 10
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1120,
+     "fn": 2,
+     "fp": 10
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1120,
+     "fn": 2,
+     "fp": 10
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1120,
+     "fn": 2,
+     "fp": 10
+    }
+   },
+   "220": {
+    "robust": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 66
+    },
+    "improved": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 97
+    },
+    "baseline": {
+     "tp": 691,
+     "fn": 2,
+     "fp": 57
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 66
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 67
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 70
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 66
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 67
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 692,
+     "fn": 1,
+     "fp": 70
+    }
+   },
+   "223": {
+    "robust": {
+     "tp": 806,
+     "fn": 27,
+     "fp": 45
+    },
+    "improved": {
+     "tp": 826,
+     "fn": 7,
+     "fp": 81
+    },
+    "baseline": {
+     "tp": 799,
+     "fn": 34,
+     "fp": 54
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 806,
+     "fn": 27,
+     "fp": 45
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 806,
+     "fn": 27,
+     "fp": 45
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 809,
+     "fn": 24,
+     "fp": 48
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 806,
+     "fn": 27,
+     "fp": 45
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 806,
+     "fn": 27,
+     "fp": 47
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 819,
+     "fn": 14,
+     "fp": 57
+    }
+   },
+   "230": {
+    "robust": {
+     "tp": 719,
+     "fn": 3,
+     "fp": 71
+    },
+    "improved": {
+     "tp": 720,
+     "fn": 2,
+     "fp": 113
+    },
+    "baseline": {
+     "tp": 716,
+     "fn": 6,
+     "fp": 62
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 719,
+     "fn": 3,
+     "fp": 71
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 719,
+     "fn": 3,
+     "fp": 72
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 719,
+     "fn": 3,
+     "fp": 82
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 719,
+     "fn": 3,
+     "fp": 71
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 719,
+     "fn": 3,
+     "fp": 71
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 719,
+     "fn": 3,
+     "fp": 79
+    }
+   }
+  },
+  "electrode_0db": {
+   "101": {
+    "robust": {
+     "tp": 630,
+     "fn": 10,
+     "fp": 139
+    },
+    "improved": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 238
+    },
+    "baseline": {
+     "tp": 627,
+     "fn": 13,
+     "fp": 130
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 630,
+     "fn": 10,
+     "fp": 139
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 630,
+     "fn": 10,
+     "fp": 140
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 153
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 630,
+     "fn": 10,
+     "fp": 139
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 630,
+     "fn": 10,
+     "fp": 143
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 631,
+     "fn": 9,
+     "fp": 158
+    }
+   },
+   "105": {
+    "robust": {
+     "tp": 811,
+     "fn": 15,
+     "fp": 78
+    },
+    "improved": {
+     "tp": 814,
+     "fn": 12,
+     "fp": 121
+    },
+    "baseline": {
+     "tp": 808,
+     "fn": 18,
+     "fp": 76
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 811,
+     "fn": 15,
+     "fp": 78
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 811,
+     "fn": 15,
+     "fp": 78
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 812,
+     "fn": 14,
+     "fp": 80
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 811,
+     "fn": 15,
+     "fp": 78
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 811,
+     "fn": 15,
+     "fp": 78
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 815,
+     "fn": 11,
+     "fp": 84
+    }
+   },
+   "106": {
+    "robust": {
+     "tp": 610,
+     "fn": 32,
+     "fp": 140
+    },
+    "improved": {
+     "tp": 626,
+     "fn": 16,
+     "fp": 283
+    },
+    "baseline": {
+     "tp": 602,
+     "fn": 40,
+     "fp": 129
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 610,
+     "fn": 32,
+     "fp": 140
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 610,
+     "fn": 32,
+     "fp": 140
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 612,
+     "fn": 30,
+     "fp": 142
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 610,
+     "fn": 32,
+     "fp": 140
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 610,
+     "fn": 32,
+     "fp": 141
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 616,
+     "fn": 26,
+     "fp": 162
+    }
+   },
+   "108": {
+    "robust": {
+     "tp": 509,
+     "fn": 48,
+     "fp": 233
+    },
+    "improved": {
+     "tp": 527,
+     "fn": 30,
+     "fp": 443
+    },
+    "baseline": {
+     "tp": 514,
+     "fn": 43,
+     "fp": 260
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 509,
+     "fn": 48,
+     "fp": 233
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 510,
+     "fn": 47,
+     "fp": 234
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 511,
+     "fn": 46,
+     "fp": 243
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 509,
+     "fn": 48,
+     "fp": 233
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 510,
+     "fn": 47,
+     "fp": 234
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 516,
+     "fn": 41,
+     "fp": 246
+    }
+   },
+   "109": {
+    "robust": {
+     "tp": 792,
+     "fn": 57,
+     "fp": 139
+    },
+    "improved": {
+     "tp": 817,
+     "fn": 32,
+     "fp": 194
+    },
+    "baseline": {
+     "tp": 799,
+     "fn": 50,
+     "fp": 149
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 792,
+     "fn": 57,
+     "fp": 139
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 792,
+     "fn": 57,
+     "fp": 139
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 792,
+     "fn": 57,
+     "fp": 139
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 792,
+     "fn": 57,
+     "fp": 139
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 792,
+     "fn": 57,
+     "fp": 139
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 800,
+     "fn": 49,
+     "fp": 144
+    }
+   },
+   "112": {
+    "robust": {
+     "tp": 841,
+     "fn": 6,
+     "fp": 73
+    },
+    "improved": {
+     "tp": 844,
+     "fn": 3,
+     "fp": 99
+    },
+    "baseline": {
+     "tp": 839,
+     "fn": 8,
+     "fp": 72
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 841,
+     "fn": 6,
+     "fp": 73
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 841,
+     "fn": 6,
+     "fp": 73
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 841,
+     "fn": 6,
+     "fp": 74
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 841,
+     "fn": 6,
+     "fp": 73
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 841,
+     "fn": 6,
+     "fp": 74
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 841,
+     "fn": 6,
+     "fp": 76
+    }
+   },
+   "114": {
+    "robust": {
+     "tp": 522,
+     "fn": 30,
+     "fp": 259
+    },
+    "improved": {
+     "tp": 531,
+     "fn": 21,
+     "fp": 424
+    },
+    "baseline": {
+     "tp": 454,
+     "fn": 98,
+     "fp": 225
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 522,
+     "fn": 30,
+     "fp": 259
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 522,
+     "fn": 30,
+     "fp": 259
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 522,
+     "fn": 30,
+     "fp": 267
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 522,
+     "fn": 30,
+     "fp": 259
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 522,
+     "fn": 30,
+     "fp": 259
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 522,
+     "fn": 30,
+     "fp": 275
+    }
+   },
+   "115": {
+    "robust": {
+     "tp": 618,
+     "fn": 12,
+     "fp": 142
+    },
+    "improved": {
+     "tp": 618,
+     "fn": 12,
+     "fp": 259
+    },
+    "baseline": {
+     "tp": 617,
+     "fn": 13,
+     "fp": 143
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 618,
+     "fn": 12,
+     "fp": 142
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 618,
+     "fn": 12,
+     "fp": 148
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 618,
+     "fn": 12,
+     "fp": 156
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 618,
+     "fn": 12,
+     "fp": 142
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 618,
+     "fn": 12,
+     "fp": 146
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 618,
+     "fn": 12,
+     "fp": 163
+    }
+   },
+   "116": {
+    "robust": {
+     "tp": 781,
+     "fn": 10,
+     "fp": 79
+    },
+    "improved": {
+     "tp": 785,
+     "fn": 6,
+     "fp": 111
+    },
+    "baseline": {
+     "tp": 781,
+     "fn": 10,
+     "fp": 73
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 781,
+     "fn": 10,
+     "fp": 79
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 782,
+     "fn": 9,
+     "fp": 80
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 782,
+     "fn": 9,
+     "fp": 83
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 781,
+     "fn": 10,
+     "fp": 79
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 782,
+     "fn": 9,
+     "fp": 82
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 783,
+     "fn": 8,
+     "fp": 85
+    }
+   },
+   "118": {
+    "robust": {
+     "tp": 736,
+     "fn": 26,
+     "fp": 112
+    },
+    "improved": {
+     "tp": 752,
+     "fn": 10,
+     "fp": 170
+    },
+    "baseline": {
+     "tp": 737,
+     "fn": 25,
+     "fp": 123
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 736,
+     "fn": 26,
+     "fp": 112
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 736,
+     "fn": 26,
+     "fp": 112
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 742,
+     "fn": 20,
+     "fp": 119
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 736,
+     "fn": 26,
+     "fp": 112
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 736,
+     "fn": 26,
+     "fp": 112
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 742,
+     "fn": 20,
+     "fp": 120
+    }
+   },
+   "119": {
+    "robust": {
+     "tp": 643,
+     "fn": 11,
+     "fp": 111
+    },
+    "improved": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 209
+    },
+    "baseline": {
+     "tp": 632,
+     "fn": 22,
+     "fp": 109
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 643,
+     "fn": 11,
+     "fp": 111
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 643,
+     "fn": 11,
+     "fp": 111
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 645,
+     "fn": 9,
+     "fp": 119
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 643,
+     "fn": 11,
+     "fp": 111
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 643,
+     "fn": 11,
+     "fp": 115
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 646,
+     "fn": 8,
+     "fp": 122
+    }
+   },
+   "122": {
+    "robust": {
+     "tp": 817,
+     "fn": 12,
+     "fp": 76
+    },
+    "improved": {
+     "tp": 823,
+     "fn": 6,
+     "fp": 105
+    },
+    "baseline": {
+     "tp": 817,
+     "fn": 12,
+     "fp": 77
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 817,
+     "fn": 12,
+     "fp": 76
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 817,
+     "fn": 12,
+     "fp": 76
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 819,
+     "fn": 10,
+     "fp": 80
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 817,
+     "fn": 12,
+     "fp": 76
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 818,
+     "fn": 11,
+     "fp": 79
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 820,
+     "fn": 9,
+     "fp": 83
+    }
+   },
+   "124": {
+    "robust": {
+     "tp": 497,
+     "fn": 23,
+     "fp": 159
+    },
+    "improved": {
+     "tp": 513,
+     "fn": 7,
+     "fp": 303
+    },
+    "baseline": {
+     "tp": 509,
+     "fn": 11,
+     "fp": 155
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 497,
+     "fn": 23,
+     "fp": 159
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 498,
+     "fn": 22,
+     "fp": 160
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 498,
+     "fn": 22,
+     "fp": 166
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 497,
+     "fn": 23,
+     "fp": 159
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 498,
+     "fn": 22,
+     "fp": 162
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 499,
+     "fn": 21,
+     "fp": 174
+    }
+   },
+   "201": {
+    "robust": {
+     "tp": 738,
+     "fn": 16,
+     "fp": 121
+    },
+    "improved": {
+     "tp": 745,
+     "fn": 9,
+     "fp": 242
+    },
+    "baseline": {
+     "tp": 736,
+     "fn": 18,
+     "fp": 111
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 738,
+     "fn": 16,
+     "fp": 121
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 738,
+     "fn": 16,
+     "fp": 122
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 739,
+     "fn": 15,
+     "fp": 137
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 738,
+     "fn": 16,
+     "fp": 121
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 738,
+     "fn": 16,
+     "fp": 125
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 739,
+     "fn": 15,
+     "fp": 158
+    }
+   },
+   "202": {
+    "robust": {
+     "tp": 525,
+     "fn": 6,
+     "fp": 151
+    },
+    "improved": {
+     "tp": 528,
+     "fn": 3,
+     "fp": 280
+    },
+    "baseline": {
+     "tp": 522,
+     "fn": 9,
+     "fp": 149
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 525,
+     "fn": 6,
+     "fp": 151
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 525,
+     "fn": 6,
+     "fp": 151
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 525,
+     "fn": 6,
+     "fp": 162
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 525,
+     "fn": 6,
+     "fp": 151
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 525,
+     "fn": 6,
+     "fp": 153
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 526,
+     "fn": 5,
+     "fp": 173
+    }
+   },
+   "203": {
+    "robust": {
+     "tp": 854,
+     "fn": 135,
+     "fp": 66
+    },
+    "improved": {
+     "tp": 945,
+     "fn": 44,
+     "fp": 148
+    },
+    "baseline": {
+     "tp": 854,
+     "fn": 135,
+     "fp": 80
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 854,
+     "fn": 135,
+     "fp": 66
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 855,
+     "fn": 134,
+     "fp": 67
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 869,
+     "fn": 120,
+     "fp": 70
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 854,
+     "fn": 135,
+     "fp": 66
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 855,
+     "fn": 134,
+     "fp": 66
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 872,
+     "fn": 117,
+     "fp": 73
+    }
+   },
+   "205": {
+    "robust": {
+     "tp": 900,
+     "fn": 17,
+     "fp": 74
+    },
+    "improved": {
+     "tp": 906,
+     "fn": 11,
+     "fp": 92
+    },
+    "baseline": {
+     "tp": 898,
+     "fn": 19,
+     "fp": 76
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 900,
+     "fn": 17,
+     "fp": 74
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 900,
+     "fn": 17,
+     "fp": 74
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 902,
+     "fn": 15,
+     "fp": 74
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 900,
+     "fn": 17,
+     "fp": 74
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 901,
+     "fn": 16,
+     "fp": 74
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 902,
+     "fn": 15,
+     "fp": 75
+    }
+   },
+   "207": {
+    "robust": {
+     "tp": 562,
+     "fn": 86,
+     "fp": 140
+    },
+    "improved": {
+     "tp": 610,
+     "fn": 38,
+     "fp": 301
+    },
+    "baseline": {
+     "tp": 559,
+     "fn": 89,
+     "fp": 153
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 562,
+     "fn": 86,
+     "fp": 140
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 562,
+     "fn": 86,
+     "fp": 140
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 564,
+     "fn": 84,
+     "fp": 149
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 562,
+     "fn": 86,
+     "fp": 140
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 562,
+     "fn": 86,
+     "fp": 140
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 580,
+     "fn": 68,
+     "fp": 175
+    }
+   },
+   "208": {
+    "robust": {
+     "tp": 741,
+     "fn": 264,
+     "fp": 61
+    },
+    "improved": {
+     "tp": 942,
+     "fn": 63,
+     "fp": 106
+    },
+    "baseline": {
+     "tp": 730,
+     "fn": 275,
+     "fp": 65
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 741,
+     "fn": 264,
+     "fp": 61
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 742,
+     "fn": 263,
+     "fp": 61
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 756,
+     "fn": 249,
+     "fp": 65
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 741,
+     "fn": 264,
+     "fp": 61
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 748,
+     "fn": 257,
+     "fp": 61
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 770,
+     "fn": 235,
+     "fp": 68
+    }
+   },
+   "209": {
+    "robust": {
+     "tp": 993,
+     "fn": 23,
+     "fp": 54
+    },
+    "improved": {
+     "tp": 1002,
+     "fn": 14,
+     "fp": 75
+    },
+    "baseline": {
+     "tp": 993,
+     "fn": 23,
+     "fp": 60
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 993,
+     "fn": 23,
+     "fp": 54
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 993,
+     "fn": 23,
+     "fp": 55
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 994,
+     "fn": 22,
+     "fp": 57
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 993,
+     "fn": 23,
+     "fp": 54
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 993,
+     "fn": 23,
+     "fp": 55
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 996,
+     "fn": 20,
+     "fp": 58
+    }
+   },
+   "215": {
+    "robust": {
+     "tp": 1103,
+     "fn": 19,
+     "fp": 28
+    },
+    "improved": {
+     "tp": 1114,
+     "fn": 8,
+     "fp": 44
+    },
+    "baseline": {
+     "tp": 1104,
+     "fn": 18,
+     "fp": 31
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1103,
+     "fn": 19,
+     "fp": 28
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1103,
+     "fn": 19,
+     "fp": 28
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1105,
+     "fn": 17,
+     "fp": 30
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1103,
+     "fn": 19,
+     "fp": 28
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1103,
+     "fn": 19,
+     "fp": 28
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1109,
+     "fn": 13,
+     "fp": 33
+    }
+   },
+   "220": {
+    "robust": {
+     "tp": 689,
+     "fn": 4,
+     "fp": 137
+    },
+    "improved": {
+     "tp": 689,
+     "fn": 4,
+     "fp": 218
+    },
+    "baseline": {
+     "tp": 690,
+     "fn": 3,
+     "fp": 136
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 689,
+     "fn": 4,
+     "fp": 137
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 689,
+     "fn": 4,
+     "fp": 137
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 689,
+     "fn": 4,
+     "fp": 147
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 689,
+     "fn": 4,
+     "fp": 137
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 689,
+     "fn": 4,
+     "fp": 138
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 689,
+     "fn": 4,
+     "fp": 152
+    }
+   },
+   "223": {
+    "robust": {
+     "tp": 762,
+     "fn": 71,
+     "fp": 100
+    },
+    "improved": {
+     "tp": 816,
+     "fn": 17,
+     "fp": 159
+    },
+    "baseline": {
+     "tp": 767,
+     "fn": 66,
+     "fp": 109
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 762,
+     "fn": 71,
+     "fp": 100
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 762,
+     "fn": 71,
+     "fp": 100
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 769,
+     "fn": 64,
+     "fp": 105
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 762,
+     "fn": 71,
+     "fp": 100
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 762,
+     "fn": 71,
+     "fp": 102
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 783,
+     "fn": 50,
+     "fp": 111
+    }
+   },
+   "230": {
+    "robust": {
+     "tp": 708,
+     "fn": 14,
+     "fp": 139
+    },
+    "improved": {
+     "tp": 710,
+     "fn": 12,
+     "fp": 219
+    },
+    "baseline": {
+     "tp": 704,
+     "fn": 18,
+     "fp": 142
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 708,
+     "fn": 14,
+     "fp": 139
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 708,
+     "fn": 14,
+     "fp": 139
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 710,
+     "fn": 12,
+     "fp": 143
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 708,
+     "fn": 14,
+     "fp": 139
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 708,
+     "fn": 14,
+     "fp": 139
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 711,
+     "fn": 11,
+     "fp": 144
+    }
+   }
+  },
+  "clean": {
+   "101": {
+    "robust": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 4
+    },
+    "improved": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 4
+    },
+    "baseline": {
+     "tp": 637,
+     "fn": 3,
+     "fp": 4
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 4
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 4
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 4
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 4
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 4
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 639,
+     "fn": 1,
+     "fp": 4
+    }
+   },
+   "105": {
+    "robust": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 1
+    },
+    "improved": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 1
+    },
+    "baseline": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 1
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 1
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 1
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 1
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 1
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 1
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 825,
+     "fn": 1,
+     "fp": 1
+    }
+   },
+   "106": {
+    "robust": {
+     "tp": 642,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 642,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 622,
+     "fn": 20,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 642,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 642,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 642,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 642,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 642,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 642,
+     "fn": 0,
+     "fp": 0
+    }
+   },
+   "108": {
+    "robust": {
+     "tp": 557,
+     "fn": 0,
+     "fp": 5
+    },
+    "improved": {
+     "tp": 557,
+     "fn": 0,
+     "fp": 6
+    },
+    "baseline": {
+     "tp": 552,
+     "fn": 5,
+     "fp": 7
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 557,
+     "fn": 0,
+     "fp": 5
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 557,
+     "fn": 0,
+     "fp": 5
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 557,
+     "fn": 0,
+     "fp": 5
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 557,
+     "fn": 0,
+     "fp": 5
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 557,
+     "fn": 0,
+     "fp": 5
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 557,
+     "fn": 0,
+     "fp": 5
+    }
+   },
+   "109": {
+    "robust": {
+     "tp": 848,
+     "fn": 1,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 848,
+     "fn": 1,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 846,
+     "fn": 3,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 848,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 848,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 848,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 848,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 848,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 848,
+     "fn": 1,
+     "fp": 0
+    }
+   },
+   "112": {
+    "robust": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 847,
+     "fn": 0,
+     "fp": 0
+    }
+   },
+   "114": {
+    "robust": {
+     "tp": 552,
+     "fn": 0,
+     "fp": 3
+    },
+    "improved": {
+     "tp": 552,
+     "fn": 0,
+     "fp": 3
+    },
+    "baseline": {
+     "tp": 477,
+     "fn": 75,
+     "fp": 1
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 552,
+     "fn": 0,
+     "fp": 3
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 552,
+     "fn": 0,
+     "fp": 3
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 552,
+     "fn": 0,
+     "fp": 3
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 552,
+     "fn": 0,
+     "fp": 3
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 552,
+     "fn": 0,
+     "fp": 3
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 552,
+     "fn": 0,
+     "fp": 3
+    }
+   },
+   "115": {
+    "robust": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 630,
+     "fn": 0,
+     "fp": 0
+    }
+   },
+   "116": {
+    "robust": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 791,
+     "fn": 0,
+     "fp": 0
+    }
+   },
+   "118": {
+    "robust": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 762,
+     "fn": 0,
+     "fp": 0
+    }
+   },
+   "119": {
+    "robust": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 654,
+     "fn": 0,
+     "fp": 0
+    }
+   },
+   "122": {
+    "robust": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 829,
+     "fn": 0,
+     "fp": 0
+    }
+   },
+   "124": {
+    "robust": {
+     "tp": 520,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 520,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 517,
+     "fn": 3,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 520,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 520,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 520,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 520,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 520,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 520,
+     "fn": 0,
+     "fp": 0
+    }
+   },
+   "201": {
+    "robust": {
+     "tp": 746,
+     "fn": 8,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 746,
+     "fn": 8,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 736,
+     "fn": 18,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 746,
+     "fn": 8,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 746,
+     "fn": 8,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 746,
+     "fn": 8,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 746,
+     "fn": 8,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 746,
+     "fn": 8,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 746,
+     "fn": 8,
+     "fp": 0
+    }
+   },
+   "202": {
+    "robust": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 524,
+     "fn": 7,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 530,
+     "fn": 1,
+     "fp": 0
+    }
+   },
+   "203": {
+    "robust": {
+     "tp": 971,
+     "fn": 18,
+     "fp": 7
+    },
+    "improved": {
+     "tp": 975,
+     "fn": 14,
+     "fp": 10
+    },
+    "baseline": {
+     "tp": 890,
+     "fn": 99,
+     "fp": 2
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 971,
+     "fn": 18,
+     "fp": 7
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 972,
+     "fn": 17,
+     "fp": 7
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 973,
+     "fn": 16,
+     "fp": 8
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 972,
+     "fn": 17,
+     "fp": 7
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 972,
+     "fn": 17,
+     "fp": 8
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 973,
+     "fn": 16,
+     "fp": 8
+    }
+   },
+   "205": {
+    "robust": {
+     "tp": 916,
+     "fn": 1,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 916,
+     "fn": 1,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 914,
+     "fn": 3,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 916,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 916,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 916,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 916,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 916,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 916,
+     "fn": 1,
+     "fp": 0
+    }
+   },
+   "207": {
+    "robust": {
+     "tp": 639,
+     "fn": 9,
+     "fp": 4
+    },
+    "improved": {
+     "tp": 642,
+     "fn": 6,
+     "fp": 7
+    },
+    "baseline": {
+     "tp": 581,
+     "fn": 67,
+     "fp": 4
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 639,
+     "fn": 9,
+     "fp": 4
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 639,
+     "fn": 9,
+     "fp": 4
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 639,
+     "fn": 9,
+     "fp": 5
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 639,
+     "fn": 9,
+     "fp": 4
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 639,
+     "fn": 9,
+     "fp": 5
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 639,
+     "fn": 9,
+     "fp": 5
+    }
+   },
+   "208": {
+    "robust": {
+     "tp": 980,
+     "fn": 25,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 981,
+     "fn": 24,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 673,
+     "fn": 332,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 980,
+     "fn": 25,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 980,
+     "fn": 25,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 980,
+     "fn": 25,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 980,
+     "fn": 25,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 980,
+     "fn": 25,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 980,
+     "fn": 25,
+     "fp": 0
+    }
+   },
+   "209": {
+    "robust": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1015,
+     "fn": 1,
+     "fp": 0
+    }
+   },
+   "215": {
+    "robust": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 1118,
+     "fn": 4,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 1121,
+     "fn": 1,
+     "fp": 0
+    }
+   },
+   "220": {
+    "robust": {
+     "tp": 693,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 693,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 693,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 693,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 693,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 693,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 693,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 693,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 693,
+     "fn": 0,
+     "fp": 0
+    }
+   },
+   "223": {
+    "robust": {
+     "tp": 832,
+     "fn": 1,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 832,
+     "fn": 1,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 826,
+     "fn": 7,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 832,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 832,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 832,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 832,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 832,
+     "fn": 1,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 832,
+     "fn": 1,
+     "fp": 0
+    }
+   },
+   "230": {
+    "robust": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 0
+    },
+    "improved": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 0
+    },
+    "baseline": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.03": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.045": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.2, share 0.06": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.05": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.07": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 0
+    },
+    "quantile 0.3, share 0.09": {
+     "tp": 722,
+     "fn": 0,
+     "fp": 0
+    }
+   }
+  }
+ }
+}

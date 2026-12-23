@@ -69,6 +69,16 @@ Limits: [PROTOCOL_V2.md](PROTOCOL_V2.md), committed before the first look at the
 
 **Why N2 was missed.** One patient. Record 848 counts as noisy almost all the time (894 of 897 windows), so the stricter rule is always on, and it misses 831 of 4,246 beats on the clean signal. Version 1.0 misses 71. Without this record both versions have the same F1 on clean signals (0.998). The record stays in, and the result stays a miss. Nothing was tuned afterwards.
 
+**Can it be repaired?** Checked on 23 December 2026 on the 24 development recordings only: [`noise_rule_study.json`](../results/noise_rule_study.json), script `scripts/noise_rule_study.py`. Six variants of the rule ask in addition that the quiet gaps between the beats are loud, so that wide beats alone do not count as noise.
+
+| F1, 10 minutes of each recording | Present rule | Six variants | Version 1.0 |
+|---|---|---|---|
+| Muscle noise, 6 / 3 / 0 dB | 0.9559 / 0.9145 / 0.8606 | 0.9529 to 0.9558 / 0.9107 to 0.9144 / 0.8605 to 0.8612 | 0.9346 / 0.8811 / 0.8346 |
+| Electrode noise, 6 / 3 / 0 dB | 0.9769 / 0.9504 / 0.9024 | 0.9765 to 0.9771 / 0.9473 to 0.9504 / 0.8995 to 0.9024 | 0.9736 / 0.9299 / 0.8728 |
+| Clean | 0.9975 | 0.9975 | 0.9975 |
+
+None is better by more than 0.0006, and most lose more than that in other cases. On the clean development signals every variant gives the same result as the present rule, so none of these recordings shows the fault of record 848, and there is nothing to learn the repair from. Choosing a variant because it helps record 848 would be tuning on the test. **The detector stays as it is, and N2 stays missed:** by 0.0011 in one of six cases, with an interval over the recordings of -0.0041 to +0.0011.
+
 **The useful part is the rating.** In windows rated good at least 98 % of the beats are right even at -3 dB. But few windows are left: at 0 dB 31 % and 18 %. On clean signals 9 % of the windows are now thrown away, before 2 %.
 
 **Which one to use:** `improved` for calm signals, `robust` when noise is likely. `improved` stays the default.
