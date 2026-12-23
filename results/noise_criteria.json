@@ -1,0 +1,76 @@
+{
+ "N1": {
+  "met": true,
+  "value": {
+   "muscle_6db": -0.0017,
+   "muscle_3db": -0.0035,
+   "muscle_0db": -0.0029,
+   "electrode_6db": 0.0024,
+   "electrode_3db": 0.0011,
+   "electrode_0db": 0.0006
+  }
+ },
+ "N2": {
+  "met": false,
+  "value": {
+   "muscle_6db": 0.004,
+   "muscle_3db": 0.015,
+   "muscle_0db": 0.0227,
+   "electrode_6db": -0.0011,
+   "electrode_3db": 0.0035,
+   "electrode_0db": 0.0168
+  }
+ },
+ "N3": {
+  "met": true,
+  "value": [
+   0.9957441942150448,
+   0.9978901636005703
+  ]
+ },
+ "N4": {
+  "met": true,
+  "value": [
+   0.9952871744429714,
+   0
+  ]
+ },
+ "N5": {
+  "met": true,
+  "value": [
+   0.9963672228158132,
+   0.9963755311367354,
+   0.9963674019527269
+  ]
+ },
+ "N6": {
+  "met": true,
+  "value": {
+   "clean": 0.9067261241174285,
+   "muscle_0db": 0.3114478114478115,
+   "electrode_0db": 0.1750410083743417
+  }
+ },
+ "N7": {
+  "met": true,
+  "value": {
+   "muscle_0db": 0.9893077908336582,
+   "electrode_0db": 0.9964427704540699
+  }
+ },
+ "N8": {
+  "met": true,
+  "value": {
+   "sensitivity": 0.8256410256410256,
+   "specificity": 0.9091226234083377
+  }
+ },
+ "N9": {
+  "met": true,
+  "value": 0.9955860716037274
+ },
+ "N10": {
+  "met": true,
+  "value": 312.5
+ }
+}

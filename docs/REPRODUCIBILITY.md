@@ -10,7 +10,7 @@ pytest -q
 python scripts/replay.py                                             # one recorded minute, no download
 ```
 
-The complete evaluation, about 150 MB of download:
+The complete evaluation, about 200 MB of download:
 
 ```bash
 python scripts/download_data.py
@@ -18,6 +18,10 @@ python scripts/freeze.py                                             # the froze
 python scripts/run_benchmark.py --split heldout --out out/heldout.json
 python scripts/check_results.py out/heldout.json results/heldout.json --skip runtime
 python scripts/evaluate.py out/heldout.json
+python scripts/run_noise_benchmark.py --split heldout --workers 3 --out out/noise_heldout.json   # second test, about 1 hour
+python scripts/check_results.py out/noise_heldout.json results/noise_heldout.json --skip real_time
+python scripts/evaluate_noise.py out/noise_heldout.json
+python scripts/plot_noise.py cases results/noise_heldout.json --out docs/figures/noise_cases.png
 ```
 
 About 10 to 30 minutes with 3 processes on a laptop. Each process needs about 150 MB of memory. If a process is killed, use fewer (`--workers 2`).

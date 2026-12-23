@@ -9,7 +9,10 @@
 | Used | 48 records of 30 minutes, 360 Hz, 11 bit, first lead | the three noise recordings `ma`, `em`, `bw` |
 | Downloaded | 22 December 2026 | 22 December 2026 |
 
-Size and SHA-256 of both files: [`configs/data_manifest.json`](../configs/data_manifest.json). `scripts/download_data.py` refuses a file with another checksum. The reader opens the archives directly and does not unpack them.
+**Second test:** *MIT-BIH Supraventricular Arrhythmia Database* 1.0.0, PhysioNet, original publication S. D. Greenwald, PhD thesis, Harvard-MIT Division of Health Sciences and Technology, 1990, [doi:10.13026/C2V30W](https://doi.org/10.13026/C2V30W), ODC-By 1.0. 78 records of 30 minutes, 128 Hz, first lead, downloaded 23 December 2026.
+It was published to add examples of extra beats from the atria. Its annotations were not checked here.
+
+Size and SHA-256 of all files: [`configs/data_manifest.json`](../configs/data_manifest.json). `scripts/download_data.py` refuses a file with another checksum. The reader opens the archives directly and does not unpack them.
 
 **Not included.** The recordings are not in this repository, except one minute of record 119 for the tests ([fixture](../tests/fixtures)) and six extracts of 40 s on the demo page. Both are under ODC-By 1.0.
 

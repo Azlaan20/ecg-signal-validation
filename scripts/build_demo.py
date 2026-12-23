@@ -54,7 +54,7 @@ def main() -> None:
             raise SystemExit(f"{name} is not a development record")
         rec = Archive(a.data_dir / "mitdb-1.0.0.zip").record(name)
         fs = rec.fs
-        cfg = Config.load(ROOT / "configs" / "detector.json", fs=fs)
+        cfg = Config.load(ROOT / "configs" / "detector_v2.json", fs=fs)
         first, page = round((start - LEAD_S) * fs), round(LEAD_S * fs)
         last = first + round((LEAD_S + SHOWN_S) * fs)
         x = rec.signals[first:last, 0].copy()
@@ -67,7 +67,7 @@ def main() -> None:
         time = lambda n, page=page, fs=fs: round((n - page) / fs, 3)  # noqa: E731
         case: dict = {"key": key, "title": title, "origin": origin, "record": name, "lead": rec.leads[0]}
         case["fs"] = fs / 2
-        res = process(cfg, x)
+        res = process(cfg, x, detector="robust")
         hold = np.where(np.isnan(x), 0.0, x)
         value = lambda y, page=page: [None if np.isnan(v) else round(float(v), 3) for v in y[page::2]]  # noqa: E731
         case["raw"], case["filtered"] = value(x), value(res.filtered)
@@ -79,7 +79,7 @@ def main() -> None:
         inside = [any(p <= r < q for p, q in runs(np.isnan(x))) for r in ref]
         visible = ref[(ref >= page) & ~np.array(inside, bool)]
         case["reference"] = [time(r) for r in visible]
-        for d in ("improved", "baseline"):
+        for d in ("robust", "improved", "baseline"):
             beats = [b for b in process(cfg, x, detector=d).beats if b.r >= page]
             found = np.array([b.r for b in beats], int)
             m = match(visible, found, round(0.15 * fs))

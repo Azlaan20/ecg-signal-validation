@@ -2,12 +2,12 @@
 // Shows data.json. All signals and beats were calculated by scripts/build_demo.py.
 
 const NOTES = {
-  normal: "A clean signal. Both detectors find every beat.",
-  ectopic: "The wide beats come early from the ventricle. They have a different shape, and both detectors find them.",
-  noisy: "Noise from a loose electrode, 6 dB signal-to-noise ratio. Both detectors still find every beat here.",
-  very_noisy: "At 0 dB the noise is as strong as the signal. The improved detector misses nothing but invents beats. The simple one misses some and invents fewer. The heart rate is far too high, and the quality rating notices it in only 4 of 20 windows. Both are known weaknesses.",
+  normal: "A clean signal. All three detectors find every beat.",
+  ectopic: "The wide beats come early from the ventricle. They have a different shape, and all detectors find them.",
+  noisy: "Noise from a loose electrode, 6 dB signal-to-noise ratio. All detectors still find every beat here.",
+  very_noisy: "At 0 dB the noise is as strong as the signal. The improved detector of version 1.0 invents 14 beats. The robust one invents 2 and misses 2, about as good as the simple one. The quality rating marks 12 of 20 windows as noisy, the old rating marked 4.",
   gaps: "A gap of 0.02 s is bridged. After a longer gap the detector starts again and learns for two seconds, so the first beats appear late. No beat is reported inside a gap.",
-  difficult: "A passage in which the improved detector fails: small beats, a changing baseline and noise. The simple detector is a little better here. It is shown on purpose.",
+  difficult: "A passage in which every detector fails: small beats, a changing baseline and noise. The quality rating marks 18 of 20 windows as noisy. It is shown on purpose.",
 };
 const WINDOW = 8; // seconds on the screen
 const $ = (id) => document.getElementById(id);
@@ -133,8 +133,8 @@ function draw() {
   const hits = done.filter((b) => b[2]).length;
   const missed = det.missed.filter((s) => s + 0.5 <= t).length;
   $("counts").textContent = `${hits} / ${missed} / ${done.length - hits}`;
-  // the heart rate belongs to the improved detector
-  const hr = $("detector").value === "improved" ? lastBefore(current.heart_rate, t) : null;
+  // the heart rate belongs to the robust detector
+  const hr = $("detector").value === "robust" ? lastBefore(current.heart_rate, t) : null;
   $("hr").textContent = hr && hr[1] !== null ? `${Math.round(hr[1])} /min` : "not available";
   const q = lastBefore(current.quality, t - 2);
   $("quality").textContent = q ? q[1] : "–";

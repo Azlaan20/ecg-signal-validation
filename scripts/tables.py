@@ -112,9 +112,45 @@ def text(res: dict, crit: dict) -> str:
     return "\n".join(out)
 
 
+def second(res: dict, crit: dict) -> str:
+    """The second protocol: strong noise on another database."""
+    met = sum(c["met"] for c in crit.values())
+    n = res["cases"]["clean"]["pooled"]["robust"]
+    out = [
+        "",
+        "# Second protocol: strong noise, 78 recordings of another database",
+        "",
+        "Definitions: [PROTOCOL_V2.md](PROTOCOL_V2.md). Scored once.",
+        "",
+        f"**{met} of {len(crit)} criteria met.** Criteria: `results/noise_criteria.json`. "
+        f"Clean signal: {n['records']} recordings, {n['beats']:,} beats.",
+        "",
+        "F1 with its 95 % interval over patients. *Difference:* robust minus baseline, both on the same patients.",
+        "",
+    ]
+    rows = []
+    for name, c in res["cases"].items():
+        p = c["pooled"]
+        f1 = [f"{p[d]['f1']:.4f} ({p[d]['f1_interval95'][0]:.3f} to {p[d]['f1_interval95'][1]:.3f})" for d in p]
+        lo, hi = c["f1_difference_interval95"]["baseline"]
+        r = p["robust"]["rating_new"]
+        rows.append(
+            [
+                noise(name).replace("_", " "),
+                *f1,
+                f"{p['robust']['f1'] - p['baseline']['f1']:+.4f} ({lo:+.3f} to {hi:+.3f})",
+                f"{r['good_share']:.2f}",
+                f"{r['in_good']['f1']:.4f}",
+            ]
+        )
+    head = ["Case", "Robust (1.1)", "Improved (1.0)", "Baseline", "Difference", "Windows rated good", "F1 inside them"]
+    return "\n".join(out + table(head, rows))
+
+
 def main() -> None:
-    res, crit = (json.loads((ROOT / "results" / f).read_text()) for f in ("heldout.json", "criteria.json"))
-    new, path = text(res, crit), ROOT / "docs" / "RESULTS.md"
+    load = lambda f: json.loads((ROOT / "results" / f).read_text(encoding="utf-8"))
+    new, path = text(load("heldout.json"), load("criteria.json")), ROOT / "docs" / "RESULTS.md"
+    new += second(load("noise_heldout.json"), load("noise_criteria.json"))
     if "--check" in sys.argv:
         sys.exit(0 if path.read_text(encoding="utf-8") == new else "docs/RESULTS.md is out of date")
     path.write_text(new, encoding="utf-8", newline="\n")

@@ -12,7 +12,7 @@ Everything except the zero-phase filter is **causal**: an output uses only sampl
 
 ## Sampling
 
-The tests and results use 360 Hz. 100 to 2000 Hz are accepted, and all times are converted to samples. Other frequencies than 360 Hz were tested with synthetic signals only. A file with uneven time stamps, repeated or missing samples is reported and put on an even grid.
+The first protocol uses 360 Hz, the second 128 Hz. 100 to 2000 Hz are accepted, and all times are converted to samples. Other frequencies were tested with synthetic signals only. A file with uneven time stamps, repeated or missing samples is reported and put on an even grid.
 
 ## Display filter
 
@@ -48,6 +48,11 @@ Calculated response at 360 Hz:
 |---|---|
 | Baseline | larger than half of the maximum of the last 3 s, and 200 ms after the last beat |
 | Improved | larger than 30 % of the way from the noise level to the signal level. Both levels follow the candidates with a weight of 1/8. 200 ms refractory period. Between 200 and 360 ms after a beat a candidate needs half the strength of the last beat, otherwise it counts as a T wave. After 1.66 mean RR intervals without a beat, the refused candidates are examined again |
+| Robust (1.1) | in a calm signal like the improved one. In a noisy one a candidate must also reach half of the maximum of the last 3 s. The search back waits until the noise has passed, and the T wave check is left out |
+
+**Calm or noisy?** Between two beats of a clean signal the energy is almost zero, so its median is small against its maximum. In noise it is not. The signal counts as noisy when the median of the last 3 s exceeds 13 % of the maximum. Only samples that have already arrived are used.
+
+**Why the change.** In noise the limit of the improved detector sinks into the noise, and the search back turns noise into beats. Parts were switched off one after the other on the development patients, and the search back was the main cause.
 
 The rules follow ideas of Pan and Tompkins [1]. The program was written for this project and is not a port of theirs.
 
@@ -63,7 +68,7 @@ A gap of up to 0.03 s is bridged with a straight line. After a longer gap the de
 
 ## Quality rating
 
-Every 2 s: *unusable* for more than 10 % missing samples, a flat line or a clipped signal. *Noisy* if the typical size of the QRS band between the beats exceeds 12 % of its peak. The rating does not change the detection. It is a simple rule for engineering purposes, without a reference made by people.
+Every 2 s: *unusable* for more than 10 % missing samples, a flat line or a clipped signal. *Noisy* if the typical size of the QRS band between the beats exceeds 12 % of its peak, or if the median of the slope, averaged over 0.1 s, exceeds 12 % of its maximum. The second rule is new in version 1.1 (`max_slope_ratio`), because the first one alone called about half of the windows at 0 dB good. The rating does not change the detection. It is a simple rule for engineering purposes, without a reference made by people.
 
 ## Matching
 
