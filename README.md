@@ -96,4 +96,4 @@ The complete evaluation needs about 200 MB of public data: [reproducibility](doc
 
 This is a new software project. It shares no code, data or hardware with the author's earlier ECG work: a [preprint on ECG classification](https://arxiv.org/abs/2310.13965) from 2023 and a Holter monitor built by a team of four in 2025. Those two were separate projects as well.
 
-Developed with AI-assisted programming tools. Code: [MIT](LICENSE). Data: [sources and licences](docs/DATASET.md).
+Code: [MIT](LICENSE). Data: [sources and licences](docs/DATASET.md).
