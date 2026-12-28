@@ -12,15 +12,11 @@ A Python program that takes ECG samples block by block, removes baseline wander,
 
 *Data: MIT-BIH Arrhythmia Database, Moody and Mark, ODC-By 1.0.*
 
-## At a glance
+## How well it works
 
-| | |
-|---|---|
-| **Goal** | Clean noisy ECG signals and find the heartbeats in them |
-| **My role** | Solo project, developed with AI-assisted programming tools |
-| **Result** | 99.9 % of 53,617 heartbeats found in recordings of 24 patients held back for the test. In strong noise a simple detector is as good or better |
-| **What I learned** | Filters that work live and only see past samples |
-| **Technology stack** | Python, NumPy, SciPy, GitHub Actions |
+In recordings of 24 patients held back for the test, the program finds 99.9 % of 53,617 heartbeats. In strong noise a simple detector is as good or better.
+
+The filters work live, so they only see past samples. I learned how to build them that way. Solo project in Python with NumPy and SciPy, developed with AI-assisted programming tools.
 
 ## Results
 
