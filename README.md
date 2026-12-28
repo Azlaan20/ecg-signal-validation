@@ -16,7 +16,7 @@ A Python program that takes ECG samples block by block, removes baseline wander,
 
 In recordings of 24 patients held back for the test, the program finds 99.9 % of 53,617 heartbeats. In strong noise a simple detector is as good or better.
 
-The filters work live, so they only see past samples. I learned how to build them that way. Solo project in Python with NumPy and SciPy, developed with AI-assisted programming tools.
+The filters work live, so they only see past samples. I learned how to build them that way. The program needs only Python with NumPy and SciPy.
 
 ## Results
 
